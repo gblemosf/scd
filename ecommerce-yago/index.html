@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Cenários de margem e simulador de preço para o Ecommerce Yago.">
+  <title>Precificação por marketplace | Ecommerce Yago</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f3f4ee;
+      --white: #fff;
+      --ink: #172820;
+      --muted: #4d6056;
+      --line: #d9e2da;
+      --dark: #132b20;
+      --green: #1b5b3b;
+      --lime: #daf69e;
+      --tint: #eaf4df;
+      --red: #9d2f29;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+    a { color: var(--green); text-underline-offset: .2em; }
+    a:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #2d7b50; outline-offset: 3px; }
+    h1, h2, h3, p { margin: 0; }
+    h2 { font-size: clamp(1.55rem, 3vw, 2.15rem); line-height: 1.12; letter-spacing: -.04em; }
+    h3 { font-size: 1.2rem; letter-spacing: -.025em; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin-inline: auto; }
+    .hero { background: radial-gradient(ellipse at 95% 0%, #28583d, transparent 60%), var(--dark); color: var(--white); }
+    .top { display: flex; min-height: 70px; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid #ffffff38; }
+    .brand { color: var(--lime); font-weight: 750; }
+    .top time { color: #dce8dc; font-size: .81rem; }
+    .hero-content { padding-block: clamp(38px, 8vw, 84px); }
+    h1 { max-width: 700px; font-size: clamp(2.5rem, 7.5vw, 5.1rem); line-height: .99; letter-spacing: -.075em; }
+    .hero p { margin-top: 18px; color: #e0ebe0; max-width: 560px; }
+    .hero a { display: inline-block; margin-top: 25px; padding: 9px 15px; border-radius: 8px; background: var(--lime); color: var(--dark); font-weight: 720; text-decoration: none; }
+    main { padding-block: 36px 64px; }
+    section + section { margin-top: 38px; }
+    .offer { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 20px; align-items: center; padding: 22px 24px; border-radius: 16px; background: var(--tint); border: 1px solid #cfdfc6; }
+    .offer h2 { font-size: 1.18rem; letter-spacing: -.02em; }
+    .sub { color: var(--muted); font-size: .89rem; }
+    .offer strong { display: block; font-size: 1.8rem; font-variant-numeric: tabular-nums; letter-spacing: -.05em; line-height: 1.2; }
+    .intro { margin-block: 8px 17px; }
+    .tables { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+    .card-head { padding: 16px 18px 12px; }
+    table { border-collapse: collapse; width: 100%; table-layout: fixed; font-variant-numeric: tabular-nums; line-height: 1.3; }
+    thead { background: #f4f7f3; }
+    th, td { text-align: right; padding: 10px 12px; border-top: 1px solid var(--line); }
+    thead th, tbody th { font-size: .83rem; }
+    th:first-child { width: 29%; text-align: left; padding-left: 16px; }
+    td { font-size: .94rem; }
+    td small { display: block; color: var(--muted); font-size: .74rem; }
+    td:last-child { color: var(--green); background: #f1f7ea; }
+    .note { margin-top: 12px; color: var(--muted); font-size: .86rem; }
+    .simulator { padding: clamp(15px, 3vw, 26px); scroll-margin-top: 20px; }
+    .sim-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; align-items: start; margin-top: 20px; }
+    .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    label { display: grid; align-content: start; gap: 5px; font-size: .85rem; font-weight: 660; }
+    select, input { width: 100%; min-width: 0; border-radius: 7px; border: 1px solid #b9c9bd; background: #fbfcfa; color: var(--ink); padding: 8px; min-height: 43px; font: inherit; font-size: 1rem; }
+    .result { padding: 18px; border-radius: 12px; background: var(--tint); }
+    .result strong { display: block; font-size: 2.35rem; line-height: 1.15; letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
+    .result.negative strong, #error { color: var(--red); }
+    .result dl { display: grid; grid-template-columns: 1fr auto; gap: 5px 12px; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid #c9d9c0; font-size: .85rem; }
+    .result dd { margin: 0; font-weight: 680; font-variant-numeric: tabular-nums; }
+    details { margin-top: 14px; }
+    summary { cursor: pointer; font-weight: 680; }
+    details .fields { margin-top: 9px; }
+    #error { margin-top: 8px; font-size: .88rem; }
+    .rules { padding: 19px 22px; }
+    .rules ul { padding-left: 20px; margin-bottom: 0; }
+    .rules li + li { margin-top: 8px; }
+    @media (max-width: 790px) {
+      .tables, .sim-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 500px) {
+      .wrap { width: calc(100% - 24px); }
+      .top { min-height: 59px; }
+      .offer { grid-template-columns: 1fr 1fr; padding: 16px; gap: 12px; }
+      .offer > div:first-child { grid-column: 1 / -1; }
+      th, td { padding: 9px 5px; }
+      th:first-child { padding-left: 9px; }
+      td:last-child, thead th:last-child { padding-right: 8px; }
+      td { font-size: .87rem; }
+    }
+    @media print {
+      body, .hero { background: white; color: black; }
+      .brand, .top time, .hero p { color: black; }
+      .hero a, #simulador { display: none; }
+      .hero-content { padding-block: 18px; }
+      section, .card { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="top">
+        <span class="brand">#Ecommerce Yago</span>
+        <time datetime="2026-11-27">27 de novembro de 2026</time>
+      </div>
+      <div class="hero-content">
+        <h1>Precificação por marketplace</h1>
+        <p>Compare o preço de venda e a sobra por unidade do afiador e do acendedor no TikTok Shop, na Shopee e no Mercado Livre.</p>
+        <a href="#simulador">Abrir simulador</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="offer" aria-labelledby="common-title">
+      <div>
+        <h2 id="common-title">Um preço para os três canais</h2>
+        <p class="sub">Sugestão com pelo menos 20% de margem no cenário base.</p>
+      </div>
+      <div><span class="sub">Afiador</span><strong>R$ 23,90</strong></div>
+      <div><span class="sub">Acendedor</span><strong>R$ 26,90</strong></div>
+    </section>
+    <section aria-labelledby="scenarios-title">
+      <h2 id="scenarios-title">Cenários de margem</h2>
+      <p class="sub intro">Cada célula mostra o preço de venda e quanto sobra por unidade. As contas incluem R$ 1,00 de embalagem e 4% de imposto sobre a venda.</p>
+      <div class="tables">
+        <article class="card">
+          <div class="card-head">
+            <h3 id="sharpener-title">Afiador de faca</h3>
+            <p class="sub">Custo de compra de R$ 7,26</p>
+          </div>
+          <table aria-labelledby="sharpener-title">
+            <thead><tr><th scope="col">Canal</th><th scope="col">5%</th><th scope="col">10%</th><th scope="col">20%</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">TikTok Shop</th><td><b>R$ 16,35</b><small>Sobra R$ 0,82</small></td><td><b>R$ 17,52</b><small>Sobra R$ 1,76</small></td><td><b>R$ 20,44</b><small>Sobra R$ 4,09</small></td></tr>
+              <tr><th scope="row">Shopee</th><td><b>R$ 17,98</b><small>Sobra R$ 0,90</small></td><td><b>R$ 19,34</b><small>Sobra R$ 1,94</small></td><td><b>R$ 22,79</b><small>Sobra R$ 4,56</small></td></tr>
+              <tr><th scope="row">Mercado Livre</th><td><b>R$ 17,50</b><small>Sobra R$ 0,88</small></td><td><b>R$ 18,68</b><small>Sobra R$ 1,87</small></td><td><b>R$ 23,43</b><small>Sobra R$ 4,69</small></td></tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <h3 id="lighter-title">Acendedor de churrasqueira</h3>
+            <p class="sub">Custo de compra de R$ 9,34</p>
+          </div>
+          <table aria-labelledby="lighter-title">
+            <thead><tr><th scope="col">Canal</th><th scope="col">5%</th><th scope="col">10%</th><th scope="col">20%</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">TikTok Shop</th><td><b>R$ 19,12</b><small>Sobra R$ 0,96</small></td><td><b>R$ 20,49</b><small>Sobra R$ 2,05</small></td><td><b>R$ 23,90</b><small>Sobra R$ 4,78</small></td></tr>
+              <tr><th scope="row">Shopee</th><td><b>R$ 20,91</b><small>Sobra R$ 1,05</small></td><td><b>R$ 22,49</b><small>Sobra R$ 2,25</small></td><td><b>R$ 26,50</b><small>Sobra R$ 5,30</small></td></tr>
+              <tr><th scope="row">Mercado Livre</th><td><b>R$ 21,64</b><small>Sobra R$ 1,09</small></td><td><b>R$ 23,08</b><small>Sobra R$ 2,32</small></td><td><b>R$ 26,67</b><small>Sobra R$ 5,34</small></td></tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+      <p class="note">No Mercado Livre, o custo de envio sobe na faixa a partir de R$ 19,00. Nessa faixa, o afiador volta a atingir 10% de margem a R$ 20,29.</p>
+    </section>
+    <section id="simulador" class="card simulator" aria-labelledby="simulator-title">
+      <h2 id="simulator-title">Simulador por venda</h2>
+      <p class="sub intro">Ajuste os valores para conferir a margem no preço que pretende anunciar.</p>
+      <noscript>Ative o JavaScript para usar o simulador. As tabelas acima continuam disponíveis.</noscript>
+      <div class="sim-grid">
+        <form id="form" novalidate>
+          <div class="fields">
+            <label>Produto
+              <select id="product"><option value="sharpener">Afiador de faca</option><option value="lighter">Acendedor de churrasqueira</option></select>
+            </label>
+            <label>Marketplace
+              <select id="channel"><option value="tiktok">TikTok Shop</option><option value="shopee">Shopee</option><option value="mercado">Mercado Livre</option></select>
+            </label>
+            <label>Preço de venda (R$)<input id="price" type="number" inputmode="decimal" min="0.01" max="999999.99" step="0.01" value="23.90" required></label>
+            <label>Custo do produto (R$)<input id="product-cost" type="number" inputmode="decimal" min="0" max="999999.99" step="0.01" value="7.26" required></label>
+            <label>Embalagem (R$)<input id="packaging" type="number" inputmode="decimal" min="0" max="999999.99" step="0.01" value="1.00" required></label>
+            <label>Imposto sobre venda (%)<input id="tax" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="4" required></label>
+          </div>
+          <details>
+            <summary>Custos adicionais</summary>
+            <div class="fields">
+              <label>Afiliado (%)<input id="affiliate" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="0" required></label>
+              <label>Outros por venda (R$)<input id="extras" type="number" inputmode="decimal" min="0" max="999999.99" step="0.01" value="0" required></label>
+            </div>
+            <p class="note">Em outros custos, inclua anúncios por venda, frete de compra rateado ou DAS por unidade, se aplicável.</p>
+          </details>
+          <p id="error" role="status" hidden></p>
+        </form>
+        <div class="result" id="result" aria-live="polite" aria-atomic="true">
+          <span class="sub">Sobra estimada por unidade</span>
+          <strong id="net">—</strong>
+          <span id="margin">—</span>
+          <dl>
+            <dt>Taxas e envio da plataforma</dt><dd id="fee-total">—</dd>
+            <dt>Imposto</dt><dd id="tax-total">—</dd>
+            <dt>Afiliado e outros custos</dt><dd id="extras-total">—</dd>
+            <dt>Custo total da venda</dt><dd id="cost-total">—</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section class="card rules" aria-labelledby="rules-title">
+      <h2 id="rules-title">Premissas da conta</h2>
+      <ul class="sub">
+        <li><b>Margem</b> é a sobra dividida pelo preço de venda. A sobra inclui os custos informados, antes de despesas fixas e devoluções.</li>
+        <li><b>TikTok Shop</b> abaixo de R$ 50,00 cobra 10% + R$ 4,00. A partir de R$ 50,00, cobra 6% + R$ 6,00. A conta inclui o programa de envio, de 6% com teto de R$ 50,00 por item. <a href="https://seller-br.tiktok.com/university/essay?knowledge_id=24428156307201">Comissão</a> · <a href="https://seller-br.tiktok.com/university/essay?knowledge_id=5665577566734097">Programa de envio</a>.</li>
+        <li><b>Shopee</b> usa a tabela para CNPJ. Na faixa de R$ 9,00 a R$ 79,99, a taxa é 20% + R$ 4,50. A conta considera a tarifa padrão, sem adicionais de campanha. <a href="https://seller.shopee.com.br/edu/article/26839/Comissao-para-vendedores-CNPJ-e-CPF-em-2026">Tabela da Shopee</a>.</li>
+        <li><b>Mercado Livre</b> considera anúncio Clássico, comissão estimada de 11,5%, Agência ou Coleta, pacote de até 300 g e conta sem reputação ou com reputação verde. A simulação cobre preços até R$ 78,99. <a href="https://www.mercadolivre.com.br/simulador-de-custos">Simulador oficial</a>.</li>
+        <li><b>Imposto</b> de 4% é uma referência da primeira faixa do Simples Nacional para comércio. Use a alíquota efetiva da sua empresa. <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm">Lei Complementar nº 123</a>.</li>
+        <li>Para acendedores inflamáveis, confirme se o produto é aceito pelo canal e pela modalidade de envio. <a href="https://seller-br.tiktok.com/university/essay?knowledge_id=2915348630603521">Regras de envio do TikTok Shop</a>.</li>
+      </ul>
+    </section>
+  </main>
+  <script>
+    const products = {
+      sharpener: { cost: "7.26", price: "23.90" },
+      lighter: { cost: "9.34", price: "26.90" }
+    };
+
+    const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+    const percent = new Intl.NumberFormat("pt-BR", { style: "percent", maximumFractionDigits: 2 });
+    const byId = (id) => document.getElementById(id);
+    const money = (cents) => brl.format(cents / 100);
+    const cents = (id) => Math.round(byId(id).valueAsNumber * 100);
+    const percentageFee = (price, rate) => Math.round(price * Math.round(rate * 100) / 10000);
+
+    function marketplaceFee(channel, price) {
+      if (channel === "tiktok") {
+        const lowerTier = price < 5000;
+        const commission = percentageFee(price, lowerTier ? 10 : 6);
+        const fixed = lowerTier ? 400 : 600;
+        const shipping = Math.min(5000, percentageFee(price, 6));
+        return commission + fixed + shipping;
+      }
+
+      if (channel === "shopee") {
+        if (price < 900) return percentageFee(price, 20) + percentageFee(price, 50);
+        if (price < 8000) return percentageFee(price, 20) + 450;
+        if (price < 10000) return percentageFee(price, 14) + 1600;
+        if (price < 20000) return percentageFee(price, 14) + 2000;
+        return percentageFee(price, 14) + 2600;
+      }
+
+      let shipping = 565;
+      if (price >= 4900) shipping = 815;
+      else if (price >= 1900) shipping = 685;
+      return percentageFee(price, 11.5) + shipping;
+    }
+
+    const outputs = ["net", "margin", "fee-total", "tax-total", "extras-total", "cost-total"];
+
+    function update() {
+      const price = cents("price");
+      const channel = byId("channel").value;
+      const invalid = [...byId("form").querySelectorAll("input")].find((input) => !input.validity.valid);
+      let message = "";
+      if (invalid) message = "Preencha os campos com valores válidos. Use preço maior que zero e percentuais de 0 a 100.";
+      else if (channel === "mercado" && price >= 7900) {
+        message = "Para preços a partir de R$ 79,00, confira o frete no simulador oficial do Mercado Livre.";
+      }
+      byId("error").hidden = !message;
+      byId("error").textContent = message;
+      if (message) {
+        outputs.forEach((id) => { byId(id).textContent = "—"; });
+        byId("result").classList.remove("negative");
+        return;
+      }
+
+      const fee = marketplaceFee(channel, price);
+      const tax = percentageFee(price, byId("tax").valueAsNumber);
+      const extras = percentageFee(price, byId("affiliate").valueAsNumber) + cents("extras");
+      const cost = cents("product-cost") + cents("packaging") + fee + tax + extras;
+      const net = price - cost;
+      byId("net").textContent = money(net);
+      byId("margin").textContent = percent.format(net / price) + " de margem";
+      byId("fee-total").textContent = money(fee);
+      byId("tax-total").textContent = money(tax);
+      byId("extras-total").textContent = money(extras);
+      byId("cost-total").textContent = money(cost);
+      byId("result").classList.toggle("negative", net < 0);
+    }
+
+    const form = byId("form");
+    form.addEventListener("input", (event) => {
+      if (event.target.id === "product") {
+        const product = products[event.target.value];
+        byId("product-cost").value = product.cost;
+        byId("price").value = product.price;
+      }
+      update();
+    });
+    form.addEventListener("submit", (event) => event.preventDefault());
+    update();
+  </script>
+</body>
+</html>
