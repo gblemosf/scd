@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+
+<html><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+@media(max-width:760px){.rows > li > .stack-s{grid-column:2;}}
+
+.rows p+p,.places p+p,.bonus p+p,.steps p+p,.paths p+p{margin-top:12px}.rows>li>div:last-child{min-width:0}.faq details div .mono{padding:0;margin-bottom:10px}.key ul li{font-size:13px}.manifesto .mono{max-width:75ch}
+@media(max-width:760px){.rows>li>div:last-child{grid-column:2}.key{top:auto}}</style><style> .hero-pillars{font:12px/1.6 var(--mono);letter-spacing:.08em;color:var(--sage);margin-top:28px}.pillar-v5{margin-top:48px;border:1px solid var(--line);background:var(--green-deep);padding:clamp(22px,4vw,48px)}.pillar-heading{max-width:760px}.pillar-heading .h-l{font-size:clamp(26px,4vw,42px);margin:14px 0 20px}.pillar-items{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin-top:28px}.pillar-item{background:var(--green-deep);padding:clamp(18px,2.5vw,32px);display:grid;grid-template-columns:28px 1fr;gap:12px}.pillar-item .n{font:12px var(--mono);color:var(--sage)}.pillar-item .h-m{margin-bottom:14px}.pillar-item p+p,.faq-answer p+p,.places p+p,.code p+p,.bonus p+p,.steps p+p,.early p+p{margin-top:10px}.strategy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.strategy-grid article{background:var(--raise);padding:16px}.media-pending{min-height:110px;display:grid;place-items:center;border:1px dashed var(--line);color:var(--muted);font:11px var(--mono);text-align:center;padding:12px;margin-bottom:14px}.vault{min-height:150px;background:var(--black)}.statement .statement-detail p{font:15px/1.7 var(--mono);text-transform:none;letter-spacing:normal;max-width:65ch}.statement-detail{margin-top:28px}.offer-group{margin-top:24px;font:600 12px var(--mono);letter-spacing:.1em;color:var(--green);border-bottom:1px solid #c7c9bd;padding-bottom:8px}.key .offer-group+ul{margin-top:12px}.faq-answer{padding-bottom:12px}.faq details .faq-answer .mono{padding-bottom:8px}.hero .h-xl{font-size:clamp(31px,5.2vw,64px);line-height:1.02;max-width:19ch}.key .btn{white-space:normal;text-align:center}.stack-m>p.mono{max-width:74ch}@media(max-width:760px){.pillar-items,.strategy-grid{grid-template-columns:1fr}.pillar-item{padding:18px 0}.hero .h-xl{font-size:clamp(30px,7.5vw,42px)}.pillar-v5{padding:20px}.hero-pillars{font-size:10px}}</style></head><body>
+<title>Hustle Club (Copy)</title>
+<meta content="cover" name="claude:viewport-fit-sides"/>
+<meta content="Hustle Club. Comunidade privada e mentoria em grupo com Luiz Brito: mentoria ao vivo duas vezes por mês, sala de trabalho conjunto e ofertas novas antes de qualquer afiliado." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<style>
+  /* Layout: coluna unica de 1180px no ritmo do Offline Club, faixas pretas e marfim, verde Hustle como campo old money */
+  :root{
+    --black:#0B0B09;
+    --black-2:#141411;
+    --ivory:#EEEBE2;
+    --ivory-2:#E4E0D4;
+    --green:#214535;
+    --green-deep:#18322A;
+    --green-hi:#3E7A5C;
+    --sage:#A8C2AE;
+    --display:"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,"IBM Plex Mono",Consolas,monospace;
+    --maxw:1180px;
+    --gl:max(20px, env(safe-area-inset-left, 0px));
+    --gr:max(20px, env(safe-area-inset-right, 0px));
+    --ease:cubic-bezier(.2,.7,.2,1);
+    color-scheme:dark;
+  }
+  *,*::before,*::after{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{margin:0;background:var(--black);color:#fff;font-family:var(--display);-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--black);}
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  p,h1,h2,h3,h4,ul,ol,dl,dd,figure{margin:0;padding:0;}
+  ul,ol{list-style:none;}
+  button{font:inherit;color:inherit;}
+  :focus-visible{outline:2px solid var(--sage);outline-offset:3px;}
+
+  /* ---------- section themes ---------- */
+  .s-black{--bg:var(--black);--fg:#fff;--muted:rgba(255,255,255,0.64);--faint:rgba(255,255,255,0.22);--line:rgba(255,255,255,0.14);--raise:var(--black-2);--acc:var(--sage);--ph-bg:rgba(168,194,174,0.16);--ph-fg:var(--sage);--btn-bg:#fff;--btn-fg:var(--black);background:var(--bg);color:var(--fg);}
+  .s-ivory{--bg:var(--ivory);--fg:var(--black);--muted:rgba(11,11,9,0.66);--faint:rgba(11,11,9,0.2);--line:rgba(11,11,9,0.14);--raise:var(--ivory-2);--acc:var(--green);--ph-bg:rgba(33,69,53,0.12);--ph-fg:var(--green);--btn-bg:var(--black);--btn-fg:var(--ivory);background:var(--bg);color:var(--fg);}
+  .s-ivory.alt{--bg:var(--ivory-2);--raise:var(--ivory);}
+  .s-green{--bg:var(--green);--fg:var(--ivory);--muted:rgba(238,235,226,0.72);--faint:rgba(238,235,226,0.26);--line:rgba(238,235,226,0.18);--raise:var(--green-deep);--acc:var(--sage);--ph-bg:rgba(238,235,226,0.14);--ph-fg:var(--ivory);--btn-bg:var(--ivory);--btn-fg:var(--green);background:var(--bg);color:var(--fg);}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--gl);padding-right:var(--gr);}
+  .sec{padding-block:clamp(96px,13vw,168px);}
+  .sec--t{padding-block:clamp(72px,9vw,120px);}
+
+  /* ---------- type ---------- */
+  .tag{display:block;font-family:var(--mono);font-size:12.5px;font-weight:400;letter-spacing:0.02em;text-transform:uppercase;color:var(--fg);}
+  .tag b{font-weight:500;color:var(--acc);}
+  .h-xl{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:-0.035em;line-height:0.86;font-size:clamp(3rem,9.2vw,7.6rem);text-wrap:balance;}
+  .h-l{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:-0.03em;line-height:0.9;font-size:clamp(2.3rem,6vw,5rem);text-wrap:balance;}
+  .h-m{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:-0.022em;line-height:0.95;font-size:clamp(1.5rem,2.6vw,2.2rem);text-wrap:balance;}
+  .h-s{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:-0.012em;line-height:1.05;font-size:1.15rem;}
+  .mono{font-family:var(--mono);font-size:14px;line-height:1.72;color:var(--muted);max-width:64ch;}
+  .mono strong{font-weight:500;color:var(--fg);}
+  .mono--hi{color:var(--fg);}
+  .ph{background:var(--ph-bg);color:var(--ph-fg);padding:0 0.4em;font-weight:500;font-style:normal;white-space:nowrap;}
+  .acc{color:var(--acc);}
+  .stack-s>*+*{margin-top:14px;}
+  .stack-m>*+*{margin-top:24px;}
+  .stack-l>*+*{margin-top:40px;}
+
+  /* ---------- buttons ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 32px;border-radius:999px;font-family:var(--display);font-size:17px;font-weight:400;letter-spacing:-0.005em;background:var(--btn-bg);color:var(--btn-fg);border:1.5px solid var(--btn-bg);cursor:pointer;transition:transform .5s var(--ease),background .3s ease,color .3s ease;white-space:nowrap;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn .arr{display:inline-block;transition:transform .5s var(--ease);}
+  .btn:hover .arr{transform:translateX(4px);}
+  .btn--ghost{background:transparent;color:var(--fg);border-color:var(--line);}
+  .btn--ghost:hover{border-color:var(--fg);}
+  .btn--block{width:100%;}
+  .btn-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;}
+  .micro{font-family:var(--mono);font-size:12px;color:var(--muted);}
+
+  /* ---------- progress + nav ---------- */
+  .progress{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:2px;width:100%;background:var(--sage);transform-origin:0 50%;transform:scaleX(0);z-index:70;}
+  .nav{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);z-index:50;transition:background .4s ease;}
+  .nav.is-solid{background:rgba(11,11,9,0.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);}
+  .nav__in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px;}
+  .logo{display:block;width:118px;color:#fff;}
+  .logo svg{display:block;width:100%;height:auto;}
+  .logo use,.tv use,.key use{fill:currentColor;}
+  .nav__links{display:flex;gap:30px;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:0.02em;}
+  .nav__links a{color:rgba(255,255,255,0.64);transition:color .3s ease;}
+  .nav__links a:hover{color:#fff;}
+  .nav .btn{min-height:42px;padding:0 20px;font-size:14px;--btn-bg:#fff;--btn-fg:var(--black);}
+  @media (max-width:880px){.nav__links{display:none;}}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 118px);padding-bottom:clamp(72px,9vw,112px);overflow:hidden;isolation:isolate;}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(55% 45% at 50% 22%, rgba(33,69,53,0.42), transparent 72%);}
+  .hero__copy{margin-top:clamp(40px,5vw,64px);}
+  .hero .h-xl{margin-top:16px;}
+  .hero .mono{margin-top:28px;max-width:72ch;}
+  .hero .mono--hi{margin-top:18px;}
+  .hero .btn-row{margin-top:32px;}
+
+  /* ---------- the card (CRT loop) ---------- */
+  .tv-stage{display:flex;justify-content:center;perspective:1400px;}
+  .tv{position:relative;width:min(540px,84vw);aspect-ratio:1400/860;border-radius:10% / 15%;overflow:hidden;
+    background:radial-gradient(120% 120% at 50% 44%, #FBFAF5 0%, #EEEBE2 52%, #D8D3C4 100%);
+    box-shadow:0 0 0 1px rgba(255,255,255,0.08),0 40px 90px rgba(0,0,0,0.65),0 0 70px rgba(238,235,226,0.10);
+    transform-style:preserve-3d;animation:tvFloat 6.4s var(--ease) infinite;}
+  @keyframes tvFloat{0%,100%{transform:rotateX(3deg) rotateY(-3deg) translateY(0);}50%{transform:rotateX(-1.5deg) rotateY(2.5deg) translateY(-6px);}}
+  .tv__glow{position:absolute;inset:0;background:radial-gradient(44% 36% at 50% 50%, rgba(62,122,92,0.42), rgba(33,69,53,0.14) 55%, transparent 75%);animation:glow 6.4s ease-in-out infinite;}
+  @keyframes glow{0%,100%{opacity:.85;}40%{opacity:1;}62%{opacity:.6;}64%{opacity:1;}}
+  .tv__logo{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;animation:jitter 6.4s steps(1,end) infinite;}
+  .tv__mark{position:relative;width:62%;}
+  .tv__mark svg{display:block;width:100%;height:auto;}
+  .tv__mark .g{position:absolute;inset:0;}
+  .tv__mark .g1{color:#2E7552;opacity:.5;transform:translateX(3px);filter:blur(0.6px);mix-blend-mode:multiply;animation:ghost1 6.4s steps(1,end) infinite;}
+  .tv__mark .g2{color:#8DB59C;opacity:.55;transform:translate(-2px,1px);filter:blur(0.8px);mix-blend-mode:multiply;animation:ghost2 6.4s steps(1,end) infinite;}
+  .tv__mark .base{position:relative;color:#13130F;filter:blur(0.25px);}
+  .tv__sub{font-family:var(--mono);font-size:clamp(7px,1.15vw,10px);letter-spacing:0.22em;text-transform:uppercase;color:rgba(19,19,15,0.62);}
+  @keyframes jitter{0%{transform:none;opacity:1}21%{transform:translateX(2px) skewX(-2deg);opacity:.86}22%{transform:translateX(-1px);opacity:1}23%{transform:none}58%{transform:translateY(-1px)}59%{transform:none}63%{transform:translateX(-3px) skewX(3deg);opacity:.7}64%{transform:translateX(1px);opacity:.95}65.5%{transform:none;opacity:1}86%{transform:translateX(1px)}87%{transform:none}}
+  @keyframes ghost1{0%{transform:translateX(3px);opacity:.5}21%{transform:translateX(9px);opacity:.7}23%{transform:translateX(3px);opacity:.5}63%{transform:translateX(-10px) translateY(1px);opacity:.75}65.5%{transform:translateX(3px);opacity:.5}}
+  @keyframes ghost2{0%{transform:translate(-2px,1px);opacity:.55}21%{transform:translate(-7px,1px);opacity:.75}23%{transform:translate(-2px,1px);opacity:.55}63%{transform:translate(8px,-1px);opacity:.8}65.5%{transform:translate(-2px,1px);opacity:.55}}
+  .tv__scan{position:absolute;inset:0;background:repeating-linear-gradient(to bottom, rgba(0,0,0,0.055) 0 1px, transparent 1px 3px);pointer-events:none;}
+  .tv__noise{position:absolute;inset:-20%;opacity:.22;mix-blend-mode:multiply;pointer-events:none;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.55 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    animation:noise .5s steps(4) infinite;}
+  @keyframes noise{0%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-5%)}75%{transform:translate(-2%,-3%)}100%{transform:translate(0,0)}}
+  .tv__band{position:absolute;left:0;right:0;top:0;height:28%;background:linear-gradient(to bottom, transparent, rgba(255,255,255,0.32) 50%, transparent);mix-blend-mode:soft-light;animation:band 6.4s linear infinite;pointer-events:none;}
+  @keyframes band{0%{transform:translateY(-110%)}100%{transform:translateY(420%)}}
+  .tv__vig{position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 70px rgba(0,0,0,0.30),inset 0 0 16px rgba(0,0,0,0.25);pointer-events:none;}
+
+  /* ---------- ticker ---------- */
+  .ticker{background:var(--black-2);overflow:hidden;padding-block:22px;}
+  .ticker__track{display:flex;width:max-content;animation:tick 48s linear infinite;}
+  .ticker ul{display:flex;align-items:center;gap:44px;padding-right:44px;}
+  .ticker li{display:flex;align-items:center;gap:44px;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:-0.01em;font-size:clamp(1rem,1.6vw,1.25rem);white-space:nowrap;}
+  .ticker li::after{content:"";width:7px;height:7px;background:var(--sage);transform:rotate(45deg);}
+  @keyframes tick{to{transform:translateX(-50%)}}
+
+  /* ---------- statement (word fill) ---------- */
+  .statement p{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:-0.03em;line-height:0.95;font-size:clamp(2.2rem,5.6vw,4.8rem);max-width:17ch;}
+  .statement .w{color:var(--faint);transition:color .5s ease;}
+  .statement .w.on{color:var(--fg);}
+  .statement .w.hi.on{color:var(--acc);}
+
+  /* ---------- letter ---------- */
+  .letter{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(36px,6vw,96px);align-items:start;}
+  .letter__side{position:sticky;top:120px;}
+  .letter .mono + .mono{margin-top:18px;}
+  .attempts{display:grid;gap:2px;margin-block:36px;}
+  .attempts li{background:var(--raise);padding:22px 24px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;}
+  .attempts .n{font-family:var(--mono);font-size:12.5px;color:var(--acc);padding-top:2px;}
+  .attempts .h-s{margin-bottom:8px;}
+  @media (max-width:880px){.letter{grid-template-columns:1fr;}.letter__side{position:static;}}
+
+  /* ---------- pillars ---------- */
+  .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:56px;}
+  .pillars > li{background:var(--raise);padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;gap:16px;min-height:300px;}
+  .pillars .n{font-family:var(--mono);font-size:12.5px;color:var(--acc);}
+  .pillars .h-m{margin-top:auto;}
+  @media (max-width:880px){.pillars{grid-template-columns:1fr;}.pillars > li{min-height:0;}}
+
+  /* ---------- inside rows ---------- */
+  .rows{margin-top:56px;}
+  .rows{display:grid;gap:clamp(36px,4.5vw,56px);}
+  .rows > li{display:grid;grid-template-columns:72px minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,48px);align-items:baseline;}
+  .rows .n{font-family:var(--mono);font-size:12.5px;color:var(--acc);}
+  .rows .h-m{transition:transform .6s var(--ease);}
+  .rows > li:hover .h-m{transform:translateX(8px);}
+  .rows .badge{display:inline-block;margin-bottom:10px;font-family:var(--mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--acc);}
+  @media (max-width:760px){.rows > li{grid-template-columns:44px minmax(0,1fr);}.rows > li .mono{grid-column:2;}}
+
+  /* ---------- bonus ---------- */
+  .bonus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:56px;}
+  .bonus > li{background:var(--raise);padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;gap:14px;}
+  .bonus .n{font-family:var(--mono);font-size:12.5px;color:var(--acc);}
+  .bonus .lock{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--acc);}
+  .bonus .lock svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.6;}
+  .bonus .is-locked{background:transparent;box-shadow:inset 0 0 0 1px var(--line);}
+  .bonus .is-locked .h-m,.bonus .is-locked .mono{opacity:.72;}
+  @media (max-width:880px){.bonus{grid-template-columns:1fr;}}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:64px;}
+  .steps > li{display:flex;flex-direction:column;gap:16px;}
+  .steps .n{font-family:var(--mono);font-size:12.5px;color:var(--acc);}
+  .steps .chips{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);}
+  @media (max-width:880px){.steps{grid-template-columns:1fr;gap:48px;}}
+
+  /* ---------- live ---------- */
+  .live{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:48px;}
+  .live > div{background:var(--raise);padding:22px 22px 26px;}
+  .live dt{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);}
+  .live dd{margin-top:12px;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:-0.012em;font-size:1.15rem;line-height:1.15;}
+  @media (max-width:880px){.live{grid-template-columns:1fr 1fr;}}
+  @media (max-width:420px){.live{grid-template-columns:1fr;}}
+
+  /* ---------- community ---------- */
+  .com{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:56px;}
+  .com .n{display:block;font-family:var(--mono);font-size:12.5px;color:var(--acc);margin-bottom:14px;}
+  .com .h-s{margin-bottom:10px;}
+  @media (max-width:880px){.com{grid-template-columns:1fr;gap:36px;}}
+  .pulse{display:inline-flex;align-items:center;gap:12px;margin-top:48px;font-family:var(--mono);font-size:12.5px;text-transform:uppercase;color:var(--muted);}
+  .pulse i{width:8px;height:8px;border-radius:50%;background:var(--green-hi);animation:pulse 2.4s ease-in-out infinite;}
+  @keyframes pulse{50%{opacity:.25;}}
+  .ledger{display:grid;gap:2px;margin-top:40px;}
+  .ledger li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;background:var(--raise);padding:20px 24px;}
+  .ledger li span:first-child{font-weight:700;text-transform:uppercase;letter-spacing:-0.01em;}
+  .ledger li span:last-child{font-family:var(--mono);font-size:13px;color:var(--muted);text-align:right;}
+  @media (max-width:520px){.ledger li{flex-direction:column;gap:6px;}.ledger li span:last-child{text-align:left;}}
+
+  /* ---------- early ---------- */
+  .early{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-top:56px;}
+  .early > article{background:var(--raise);padding:clamp(28px,3.4vw,44px);display:flex;flex-direction:column;gap:18px;}
+  .blur{font-weight:700;text-transform:uppercase;font-size:1.6rem;letter-spacing:-0.02em;filter:blur(8px);user-select:none;}
+  @media (max-width:760px){.early{grid-template-columns:1fr;}}
+
+  /* ---------- manifesto ---------- */
+  .manifesto .h-xl{font-size:clamp(2.6rem,8vw,6.8rem);}
+
+  /* ---------- testimonials ---------- */
+  .testis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,32px);margin-top:56px;}
+  .testi__v{aspect-ratio:4/5;max-width:100%;background:var(--black);display:flex;align-items:center;justify-content:center;border-radius:6px;}
+  .testi__v span{width:64px;height:64px;border-radius:50%;background:var(--ivory);display:flex;align-items:center;justify-content:center;color:var(--black);transition:transform .5s var(--ease);}
+  .testi:hover .testi__v span{transform:scale(1.06);}
+  .testi__v svg{width:18px;height:18px;fill:currentColor;margin-left:3px;}
+  .testi figcaption{margin-top:16px;}
+  .testi b{display:block;font-weight:700;text-transform:uppercase;letter-spacing:-0.01em;}
+  .testi p{margin-top:6px;}
+  @media (max-width:880px){.testis{grid-template-columns:1fr;max-width:420px;}}
+
+  /* ---------- access key ---------- */
+  .access{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start;}
+  .table{display:grid;gap:2px;margin-top:40px;}
+  .table li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;background:var(--raise);padding:18px 22px;}
+  .table li span:first-child{min-width:0;font-weight:500;}
+  .table li span:last-child{flex:0 0 auto;font-family:var(--mono);font-size:13px;color:var(--muted);text-align:right;}
+  .costs{display:grid;gap:14px;margin-top:36px;}
+  .costs li{font-family:var(--mono);font-size:14px;line-height:1.65;color:var(--fg);padding-left:22px;position:relative;}
+  .costs li::before{content:"";position:absolute;left:2px;top:0.62em;width:7px;height:7px;background:var(--acc);transform:rotate(45deg);}
+  .key{position:sticky;top:112px;background:var(--ivory);color:var(--black);border-radius:22px;padding:clamp(28px,3.4vw,44px);overflow:hidden;isolation:isolate;
+    --fg:var(--black);--muted:rgba(11,11,9,0.66);--acc:var(--green);--btn-bg:var(--black);--btn-fg:var(--ivory);--ph-bg:rgba(33,69,53,0.12);--ph-fg:var(--green);}
+  .key::before{content:"";position:absolute;inset:-30% -30% auto auto;width:80%;aspect-ratio:1;z-index:-1;background:radial-gradient(closest-side, rgba(62,122,92,0.28), transparent);}
+  .key__top{display:flex;justify-content:space-between;align-items:center;gap:16px;}
+  .key__logo{width:120px;color:var(--black);}
+  .key__logo svg{display:block;width:100%;height:auto;}
+  .key__plan{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:0.06em;color:var(--green);}
+  .key ul{margin-top:28px;display:grid;gap:10px;}
+  .key ul li{font-family:var(--mono);font-size:13.5px;line-height:1.55;padding-left:22px;position:relative;}
+  .key ul li::before{content:"";position:absolute;left:0;top:0.5em;width:10px;height:6px;border-left:1.5px solid var(--green);border-bottom:1.5px solid var(--green);transform:rotate(-45deg);}
+  .key__was{margin-top:32px;font-family:var(--mono);font-size:13px;color:var(--muted);text-transform:uppercase;}
+  .key__was s{text-decoration-thickness:1px;}
+  .key__now{margin-top:6px;font-weight:800;letter-spacing:-0.045em;line-height:0.85;font-size:clamp(3.6rem,7vw,5.6rem);font-variant-numeric:lining-nums;}
+  .key__now small{font-size:0.3em;font-weight:700;letter-spacing:-0.01em;vertical-align:0.95em;margin-right:6px;}
+  .key__inst{margin-top:12px;font-family:var(--mono);font-size:14px;}
+  .key__day{margin-top:6px;font-family:var(--mono);font-size:13px;color:var(--green);}
+  .key .btn{margin-top:30px;}
+  .key__fine{margin-top:14px;text-align:center;font-family:var(--mono);font-size:12px;color:var(--muted);}
+  @media (max-width:960px){.access{grid-template-columns:1fr;}.key{position:static;}}
+  @media (max-width:520px){.table li{flex-direction:column;gap:4px;}.table li span:last-child{text-align:left;}}
+
+  /* ---------- guarantee ---------- */
+  .seal{display:block;width:124px;height:124px;margin:0 auto 40px;color:var(--fg);}
+  .seal text{font-family:var(--mono);}
+
+  /* ---------- faq ---------- */
+  .faq{display:grid;gap:2px;margin-top:56px;max-width:880px;}
+  .faq details{background:var(--raise);}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 26px;font-weight:700;text-transform:uppercase;letter-spacing:-0.012em;font-size:1.02rem;line-height:1.25;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary i{flex:0 0 auto;width:14px;height:14px;position:relative;}
+  .faq summary i::before,.faq summary i::after{content:"";position:absolute;left:0;top:6.5px;width:14px;height:1.5px;background:var(--acc);transition:transform .4s var(--ease);}
+  .faq summary i::after{transform:rotate(90deg);}
+  .faq details[open] summary i::after{transform:rotate(0deg);}
+  .faq details .mono{padding:0 26px 26px;}
+
+  /* ---------- final ---------- */
+  .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-top:56px;}
+  .paths > div{background:var(--raise);padding:clamp(28px,3.4vw,44px);display:flex;flex-direction:column;gap:14px;}
+  .paths .n{font-family:var(--mono);font-size:12.5px;color:var(--acc);}
+  .paths .good{background:var(--green);--muted:rgba(238,235,226,0.78);}
+  .paths .good .n{color:var(--sage);}
+  @media (max-width:760px){.paths{grid-template-columns:1fr;}}
+
+  /* ---------- footer ---------- */
+  .foot{padding-block:64px 36px;}
+  .foot__top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px 48px;}
+  .foot__nav{display:flex;flex-wrap:wrap;gap:12px 28px;font-family:var(--mono);font-size:12px;text-transform:uppercase;}
+  .foot__nav a{color:var(--muted);transition:color .3s ease;}
+  .foot__nav a:hover{color:var(--fg);}
+  .foot__disc{margin-top:40px;font-family:var(--mono);font-size:11.5px;line-height:1.7;color:rgba(255,255,255,0.42);max-width:100ch;}
+  .foot__bot{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;font-family:var(--mono);font-size:11.5px;text-transform:uppercase;color:rgba(255,255,255,0.5);}
+  .foot__bot a{text-decoration:underline;text-underline-offset:3px;}
+
+  /* ---------- mobile cta ---------- */
+  .mcta{display:none;}
+  @media (max-width:760px){
+    .mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;align-items:center;justify-content:space-between;gap:14px;
+      padding:12px var(--gr) calc(12px + env(safe-area-inset-bottom,0px)) var(--gl);
+      background:rgba(11,11,9,0.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+      transform:translateY(110%);transition:transform .5s var(--ease);}
+    .mcta.show{transform:none;}
+    .mcta__p{font-weight:700;font-size:1.15rem;letter-spacing:-0.02em;line-height:1.05;}
+    .mcta__p small{display:block;font-family:var(--mono);font-weight:400;font-size:11px;color:rgba(255,255,255,0.6);margin-top:4px;letter-spacing:0;}
+    .mcta .btn{min-height:46px;padding:0 20px;font-size:15px;--btn-bg:#fff;--btn-fg:var(--black);}
+    .foot{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px));}
+  }
+
+
+  /* ---------- v2 additions ---------- */
+  .dim{color:var(--muted);}
+  .hero .h-xl .dim{color:rgba(255,255,255,0.42);}
+  .h-l .dim{color:var(--faint);}
+  .sig{margin-top:40px;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:-0.01em;font-size:1.1rem;}
+  .sig span{display:block;margin-top:6px;font-family:var(--mono);font-weight:400;font-size:12px;letter-spacing:0;text-transform:none;color:var(--muted);}
+
+  /* icons: liquid glass, line icon in white to grey gradient */
+  .ico{flex:0 0 auto;width:52px;height:52px;border-radius:30%;display:grid;place-items:center;position:relative;
+    background:linear-gradient(150deg,#34342f,#121210 60%,#1d1d1a);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.28),inset 0 0 0 1px rgba(255,255,255,0.08),0 10px 22px rgba(11,11,9,0.28);}
+  .ico::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,0.16),transparent 48%);pointer-events:none;}
+  .s-black .ico,.s-green .ico{background:linear-gradient(150deg,rgba(255,255,255,0.20),rgba(255,255,255,0.05) 52%,rgba(255,255,255,0.11));-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.42),inset 0 -1px 0 rgba(255,255,255,0.06),inset 0 0 0 1px rgba(255,255,255,0.14),0 10px 26px rgba(0,0,0,0.5);}
+  .ico svg{width:24px;height:24px;fill:none;stroke:url(#icoGrad);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+  .com .ico,.bonus .ico{margin-bottom:6px;}
+  .com article{display:flex;flex-direction:column;gap:12px;}
+  .com .h-s{margin-bottom:0;}
+
+  /* code of the club */
+  .code{display:grid;gap:2px;margin-top:56px;}
+  .code > li{display:grid;grid-template-columns:52px 56px minmax(0,1fr);gap:24px;align-items:center;background:var(--raise);padding:24px 28px;}
+  .code .n{font-family:var(--display);font-weight:700;font-size:1.4rem;color:var(--faint);text-align:center;}
+  .code .h-s{margin-bottom:6px;}
+  @media (max-width:640px){.code > li{grid-template-columns:52px minmax(0,1fr);gap:18px;align-items:start;padding:22px 20px;}.code .n{display:none;}}
+
+  /* VHS photo frames */
+  .vhs{position:relative;margin:0;overflow:hidden;background:#000;isolation:isolate;border-radius:4px;}
+  .vhs img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(0.84) contrast(1.06) sepia(0.06) blur(0.25px);transform:scale(1.04);transition:transform 2.4s var(--ease);}
+  .vhs.in img{transform:scale(1);}
+  .vhs::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(0,0,0,0.12) 0 1px,transparent 1px 3px);mix-blend-mode:multiply;}
+  .vhs::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 0 90px rgba(0,0,0,0.55);background:radial-gradient(120% 90% at 50% 50%,transparent 60%,rgba(0,0,0,0.25));}
+  .vhs__noise{position:absolute;inset:-20%;z-index:1;opacity:.16;pointer-events:none;mix-blend-mode:screen;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.6 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    animation:noise .6s steps(4) infinite;}
+  .vhs__track{position:absolute;left:0;right:0;top:0;height:16%;z-index:2;pointer-events:none;background:linear-gradient(to bottom,transparent,rgba(255,255,255,0.09) 45%,rgba(255,255,255,0.03) 55%,transparent);animation:track 9s linear infinite;}
+  @keyframes track{0%{transform:translateY(-120%)}70%{transform:translateY(700%)}100%{transform:translateY(700%)}}
+  .vhs__hud{position:absolute;inset:clamp(12px,2vw,20px);z-index:3;pointer-events:none;font-family:var(--mono);font-size:clamp(10px,1vw,12px);letter-spacing:0.06em;color:rgba(255,255,255,0.88);text-shadow:1px 0 0 rgba(255,60,80,0.35),-1px 0 0 rgba(80,200,255,0.3),0 0 6px rgba(0,0,0,0.6);}
+  .vhs__hud .rec{position:absolute;left:0;top:0;display:flex;align-items:center;gap:7px;}
+  .vhs__hud .rec i{width:7px;height:7px;border-radius:50%;background:#d9483b;animation:blink 1.6s steps(1,end) infinite;}
+  @keyframes blink{50%{opacity:0}}
+  .vhs__hud .sp{position:absolute;right:0;top:0;}
+  .vhs__hud .tc{position:absolute;right:0;bottom:0;font-variant-numeric:tabular-nums;}
+  .vhs figcaption{position:absolute;left:clamp(12px,2vw,20px);bottom:clamp(12px,2vw,20px);z-index:3;font-family:var(--mono);font-size:clamp(10px,1vw,12px);letter-spacing:0.06em;text-transform:uppercase;color:rgba(255,255,255,0.88);text-shadow:1px 0 0 rgba(255,60,80,0.35),-1px 0 0 rgba(80,200,255,0.3),0 0 6px rgba(0,0,0,0.6);max-width:60%;}
+  .vhs__br{position:absolute;inset:18%;z-index:3;pointer-events:none;opacity:.55;
+    background:
+      linear-gradient(#fff,#fff) left top/18px 1px no-repeat,linear-gradient(#fff,#fff) left top/1px 18px no-repeat,
+      linear-gradient(#fff,#fff) right top/18px 1px no-repeat,linear-gradient(#fff,#fff) right top/1px 18px no-repeat,
+      linear-gradient(#fff,#fff) left bottom/18px 1px no-repeat,linear-gradient(#fff,#fff) left bottom/1px 18px no-repeat,
+      linear-gradient(#fff,#fff) right bottom/18px 1px no-repeat,linear-gradient(#fff,#fff) right bottom/1px 18px no-repeat;}
+
+  .gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:64px;align-items:start;}
+  .gallery .g-a{grid-column:1/6;grid-row:1/3;aspect-ratio:3/4;}
+  .gallery .g-b{grid-column:6/13;aspect-ratio:4/3;}
+  .gallery .g-c{grid-column:8/13;aspect-ratio:5/4;}
+  .gallery__note{margin-top:20px;font-size:11.5px;}
+  @media (max-width:760px){.gallery{grid-template-columns:1fr;}.gallery .g-a,.gallery .g-b,.gallery .g-c{grid-column:auto;grid-row:auto;}.gallery .g-a{aspect-ratio:4/5;}}
+
+  .dentro-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,5vw,80px);align-items:end;}
+  .vhs--sm{aspect-ratio:3/4;max-width:100%;}
+  @media (max-width:760px){.dentro-head{grid-template-columns:1fr;}.vhs--sm{aspect-ratio:4/3;}}
+
+  .host{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,96px);align-items:center;}
+  .host__img{aspect-ratio:4/5;max-width:100%;}
+  .host__facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;}
+  .host__facts > div{background:var(--raise);padding:18px 18px 20px;}
+  .host__facts dt{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);}
+  .host__facts dd{margin-top:10px;font-weight:700;font-size:clamp(1.3rem,2vw,1.7rem);letter-spacing:-0.03em;}
+  @media (max-width:880px){.host{grid-template-columns:1fr;}.host__img{aspect-ratio:4/3;}}
+  @media (max-width:480px){.host__facts{grid-template-columns:1fr;}}
+
+  .manifesto{position:relative;overflow:hidden;isolation:isolate;}
+  .manifesto__bg{position:absolute;inset:0;z-index:-1;}
+  .manifesto__bg img{width:100%;height:100%;object-fit:cover;filter:grayscale(0.35) contrast(1.05) blur(1px);transform:scale(1.06);}
+  .manifesto__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,50,42,0.9),rgba(24,50,42,0.82) 45%,rgba(11,11,9,0.92));}
+
+  .key__x{display:block;margin-bottom:10px;font-family:var(--display);font-size:clamp(1.3rem,2vw,1.6rem);font-weight:700;letter-spacing:-0.02em;text-transform:uppercase;color:var(--fg);}
+  .key__inst{font-size:15px;}
+
+
+  /* ---------- v3 ---------- */
+  .spaces{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(36px,6vw,88px);align-items:center;}
+  .places{display:grid;gap:2px;margin-top:40px;}
+  .places > li{display:grid;grid-template-columns:52px 40px minmax(0,1fr);gap:20px;align-items:center;background:var(--raise);padding:22px 24px;}
+  .places .n{font-family:var(--mono);font-size:12.5px;color:var(--acc);}
+  .places .h-s{margin-bottom:6px;}
+  @media (max-width:960px){.spaces{grid-template-columns:1fr;}}
+  @media (max-width:520px){.places > li{grid-template-columns:52px minmax(0,1fr);}.places .n{display:none;}}
+  .vhs--ui{aspect-ratio:4/5;max-width:100%;background:#0f1110;}
+  .dc{position:absolute;inset:0;display:grid;grid-template-columns:46px 1fr 1.25fr;font-family:var(--mono);font-size:11px;color:rgba(255,255,255,0.72);filter:blur(0.3px) saturate(0.9);}
+  .dc__rail{background:#0b0c0b;display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:52px;}
+  .dc__srv{width:30px;height:30px;border-radius:10px;background:var(--green);color:var(--ivory);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:11px;letter-spacing:-0.02em;box-shadow:0 0 0 2px rgba(168,194,174,0.5);}
+  .dc__dot{width:30px;height:30px;border-radius:50%;background:#1e211f;}
+  .dc__side{background:#131614;padding:52px 12px 12px;overflow:hidden;}
+  .dc__name{font-family:var(--display);font-weight:700;font-size:12px;color:#fff;text-transform:uppercase;margin-bottom:14px;}
+  .dc__cat{margin-top:12px;font-size:9px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.4);}
+  .dc__ch{margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .dc__ch--live{color:#fff;display:flex;align-items:center;gap:6px;}
+  .dc__ch--live i{width:6px;height:6px;border-radius:50%;background:#5fbf86;animation:pulse 2s ease-in-out infinite;}
+  .dc__main{background:#191c1a;padding:52px 14px 14px;display:flex;flex-direction:column;gap:16px;overflow:hidden;}
+  .dc__title{color:#fff;padding-bottom:10px;box-shadow:0 1px 0 rgba(255,255,255,0.06);}
+  .dc__msg{display:flex;gap:10px;}
+  .dc__av{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:linear-gradient(150deg,#3a3f3b,#202421);}
+  .dc__msg > div{flex:1;display:flex;flex-direction:column;gap:6px;}
+  .dc__l{display:block;height:6px;border-radius:3px;background:rgba(255,255,255,0.14);}
+  .dc__l.w40{width:40%}.dc__l.w50{width:50%}.dc__l.w55{width:55%}.dc__l.w60{width:60%}.dc__l.w75{width:75%}.dc__l.w85{width:85%}.dc__l.w90{width:90%}
+  .dc__tag{align-self:flex-start;margin-top:2px;padding:3px 8px;border-radius:999px;background:rgba(95,191,134,0.16);color:#9fd8b4;font-size:9.5px;}
+  @media (max-width:420px){.dc{grid-template-columns:38px 1fr 1fr;font-size:10px;}}
+
+  .vhs--ui .vhs__br{display:none;}
+  .dentro-head--solo{grid-template-columns:1fr;}
+  .host--solo{grid-template-columns:1fr;max-width:860px;}
+
+  .keyimg{position:relative;width:clamp(150px,17vw,220px);aspect-ratio:1;margin:-12px 0 6px -18px;}
+  .keyimg img{width:100%;height:100%;object-fit:contain;mix-blend-mode:lighten;animation:keyBob 6s ease-in-out infinite;}
+  @keyframes keyBob{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+
+  /* ---------- reveal (gercozzi-like) ---------- */
+  .pre{opacity:0;transform:translateY(22px);filter:blur(10px);}
+  .rv{transition:opacity 1.2s var(--ease),transform 1.2s var(--ease),filter 1.2s var(--ease);transition-delay:var(--d,0s);}
+  .rv.in{filter:none;}
+  .rv.in{opacity:1;transform:none;}
+
+  .skip{position:absolute;left:-9999px;top:0;}
+  .skip:focus{left:16px;top:16px;z-index:100;background:#fff;color:var(--black);padding:10px 14px;}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{animation:none!important;transition:none!important;}
+    .pre{opacity:1;transform:none;filter:none;}
+  }
+</style>
+<svg aria-hidden="true" style="display:none">
+<symbol id="logo-mark" viewbox="0 0 161.25 30.000001">
+<defs>
+<clippath id="logoClipB"><path clip-rule="nonzero" d="M 136 6 L 150.597656 6 L 150.597656 21 L 136 21 Z M 136 6"></path></clippath>
+<clippath id="logoClipMain"><rect height="27" width="151" x="0" y="0"></rect></clippath>
+</defs>
+<g transform="matrix(1, 0, 0, 1, 4, 1)">
+<g clip-path="url(#logoClipMain)">
+<g fill-opacity="1">
+<g transform="translate(0.754294, 20.428214)"><path d="M 4.84375 -13.8125 L 4.84375 -8.15625 L 13.125 -8.15625 L 13.125 -13.8125 L 15.890625 -13.8125 L 15.890625 0 L 13.125 0 L 13.125 -5.671875 L 4.84375 -5.671875 L 4.84375 0 L 2.078125 0 L 2.078125 -13.8125 Z M 4.84375 -13.8125"></path></g>
+<g transform="translate(16.762663, 20.428214)"><path d="M 8.703125 -2.34375 C 9.460938 -2.34375 10.128906 -2.523438 10.703125 -2.890625 C 11.285156 -3.265625 11.742188 -3.773438 12.078125 -4.421875 C 12.410156 -5.066406 12.578125 -5.804688 12.578125 -6.640625 L 12.578125 -13.8125 L 15.34375 -13.8125 L 15.34375 -6.640625 C 15.34375 -5.304688 15.054688 -4.117188 14.484375 -3.078125 C 13.910156 -2.035156 13.117188 -1.210938 12.109375 -0.609375 C 11.109375 -0.015625 9.972656 0.28125 8.703125 0.28125 C 7.429688 0.28125 6.296875 -0.015625 5.296875 -0.609375 C 4.304688 -1.210938 3.519531 -2.035156 2.9375 -3.078125 C 2.363281 -4.117188 2.078125 -5.304688 2.078125 -6.640625 L 2.078125 -13.8125 L 4.84375 -13.8125 L 4.84375 -6.640625 C 4.84375 -5.804688 5.003906 -5.066406 5.328125 -4.421875 C 5.660156 -3.773438 6.117188 -3.265625 6.703125 -2.890625 C 7.296875 -2.523438 7.960938 -2.34375 8.703125 -2.34375 Z M 8.703125 -2.34375"></path></g>
+<g transform="translate(32.218063, 20.428214)"><path d="M 8.015625 -2.21875 C 9.265625 -2.21875 10.222656 -2.390625 10.890625 -2.734375 C 11.554688 -3.085938 11.890625 -3.585938 11.890625 -4.234375 C 11.890625 -4.785156 11.570312 -5.179688 10.9375 -5.421875 C 10.300781 -5.671875 9.289062 -5.796875 7.90625 -5.796875 C 5.726562 -5.796875 4.140625 -6.101562 3.140625 -6.71875 C 2.148438 -7.34375 1.65625 -8.351562 1.65625 -9.75 C 1.65625 -11.175781 2.195312 -12.253906 3.28125 -12.984375 C 4.375 -13.722656 5.953125 -14.09375 8.015625 -14.09375 C 9.285156 -14.09375 10.394531 -13.90625 11.34375 -13.53125 C 12.289062 -13.164062 13.03125 -12.648438 13.5625 -11.984375 C 14.101562 -11.328125 14.375 -10.554688 14.375 -9.671875 L 11.609375 -9.671875 C 11.609375 -10.265625 11.28125 -10.734375 10.625 -11.078125 C 9.96875 -11.429688 9.097656 -11.609375 8.015625 -11.609375 C 5.617188 -11.609375 4.421875 -10.988281 4.421875 -9.75 C 4.421875 -9.238281 4.710938 -8.867188 5.296875 -8.640625 C 5.890625 -8.410156 6.84375 -8.296875 8.15625 -8.296875 C 10.4375 -8.296875 12.085938 -7.972656 13.109375 -7.328125 C 14.140625 -6.679688 14.65625 -5.648438 14.65625 -4.234375 C 14.65625 -2.773438 14.085938 -1.65625 12.953125 -0.875 C 11.816406 -0.101562 10.171875 0.28125 8.015625 0.28125 C 6.691406 0.28125 5.53125 0.0976562 4.53125 -0.265625 C 3.539062 -0.640625 2.765625 -1.15625 2.203125 -1.8125 C 1.648438 -2.476562 1.375 -3.253906 1.375 -4.140625 L 4.140625 -4.140625 C 4.140625 -3.578125 4.492188 -3.113281 5.203125 -2.75 C 5.921875 -2.394531 6.859375 -2.21875 8.015625 -2.21875 Z M 8.015625 -2.21875"></path></g>
+<g transform="translate(45.738084, 20.428214)"><path d="M 1.109375 -11.328125 L 1.109375 -13.8125 L 14.921875 -13.8125 L 14.921875 -11.328125 L 9.390625 -11.328125 L 9.390625 0 L 6.640625 0 L 6.640625 -11.328125 Z M 1.109375 -11.328125"></path></g>
+<g transform="translate(59.811073, 20.428214)"><path d="M 2.078125 0 L 2.078125 -13.8125 L 4.84375 -13.8125 L 4.84375 -2.484375 L 13.125 -2.484375 L 13.125 0 Z M 2.078125 0"></path></g>
+<g transform="translate(72.086922, 20.428214)"><path d="M 15.609375 -11.328125 L 4.84375 -11.328125 L 4.84375 -8.15625 L 12.859375 -8.15625 L 12.859375 -5.671875 L 4.84375 -5.671875 L 4.84375 -2.484375 L 15.609375 -2.484375 L 15.609375 0 L 2.078125 0 L 2.078125 -13.8125 L 15.609375 -13.8125 Z M 15.609375 -11.328125"></path></g>
+<g transform="translate(92.353136, 20.428214)"><path d="M 8.5625 -2.34375 C 9.59375 -2.34375 10.484375 -2.648438 11.234375 -3.265625 C 11.984375 -3.890625 12.476562 -4.691406 12.71875 -5.671875 L 15.671875 -5.671875 C 15.484375 -4.503906 15.0625 -3.472656 14.40625 -2.578125 C 13.757812 -1.691406 12.9375 -0.992188 11.9375 -0.484375 C 10.945312 0.0234375 9.820312 0.28125 8.5625 0.28125 C 7.1875 0.28125 5.953125 -0.03125 4.859375 -0.65625 C 3.773438 -1.289062 2.921875 -2.144531 2.296875 -3.21875 C 1.679688 -4.300781 1.375 -5.53125 1.375 -6.90625 C 1.375 -8.289062 1.679688 -9.523438 2.296875 -10.609375 C 2.921875 -11.703125 3.773438 -12.554688 4.859375 -13.171875 C 5.953125 -13.785156 7.1875 -14.09375 8.5625 -14.09375 C 9.820312 -14.09375 10.945312 -13.835938 11.9375 -13.328125 C 12.9375 -12.828125 13.757812 -12.132812 14.40625 -11.25 C 15.0625 -10.363281 15.484375 -9.332031 15.671875 -8.15625 L 12.71875 -8.15625 C 12.476562 -9.144531 11.984375 -9.941406 11.234375 -10.546875 C 10.484375 -11.160156 9.59375 -11.46875 8.5625 -11.46875 C 7.738281 -11.46875 7.003906 -11.269531 6.359375 -10.875 C 5.710938 -10.476562 5.203125 -9.9375 4.828125 -9.25 C 4.460938 -8.570312 4.28125 -7.789062 4.28125 -6.90625 C 4.28125 -6.039062 4.460938 -5.257812 4.828125 -4.5625 C 5.203125 -3.875 5.710938 -3.332031 6.359375 -2.9375 C 7.003906 -2.539062 7.738281 -2.34375 8.5625 -2.34375 Z M 8.5625 -2.34375"></path></g>
+<g transform="translate(107.449099, 20.428214)"><path d="M 2.078125 0 L 2.078125 -13.8125 L 4.84375 -13.8125 L 4.84375 -2.484375 L 13.125 -2.484375 L 13.125 0 Z M 2.078125 0"></path></g>
+<g transform="translate(118.895506, 20.428214)"><path d="M 8.703125 -2.34375 C 9.460938 -2.34375 10.128906 -2.523438 10.703125 -2.890625 C 11.285156 -3.265625 11.742188 -3.773438 12.078125 -4.421875 C 12.410156 -5.066406 12.578125 -5.804688 12.578125 -6.640625 L 12.578125 -13.8125 L 15.34375 -13.8125 L 15.34375 -6.640625 C 15.34375 -5.304688 15.054688 -4.117188 14.484375 -3.078125 C 13.910156 -2.035156 13.117188 -1.210938 12.109375 -0.609375 C 11.109375 -0.015625 9.972656 0.28125 8.703125 0.28125 C 7.429688 0.28125 6.296875 -0.015625 5.296875 -0.609375 C 4.304688 -1.210938 3.519531 -2.035156 2.9375 -3.078125 C 2.363281 -4.117188 2.078125 -5.304688 2.078125 -6.640625 L 2.078125 -13.8125 L 4.84375 -13.8125 L 4.84375 -6.640625 C 4.84375 -5.804688 5.003906 -5.066406 5.328125 -4.421875 C 5.660156 -3.773438 6.117188 -3.265625 6.703125 -2.890625 C 7.296875 -2.523438 7.960938 -2.34375 8.703125 -2.34375 Z M 8.703125 -2.34375"></path></g>
+</g>
+</g>
+<g clip-path="url(#logoClipB)">
+<g fill-opacity="1">
+<g transform="translate(134.350911, 20.428214)"><path d="M 2.078125 0 L 2.078125 -13.8125 L 11.1875 -13.8125 C 12.445312 -13.8125 13.453125 -13.429688 14.203125 -12.671875 C 14.960938 -11.921875 15.34375 -10.921875 15.34375 -9.671875 C 15.34375 -9.140625 15.226562 -8.648438 15 -8.203125 C 14.78125 -7.765625 14.476562 -7.390625 14.09375 -7.078125 C 14.664062 -6.785156 15.109375 -6.390625 15.421875 -5.890625 C 15.734375 -5.390625 15.890625 -4.804688 15.890625 -4.140625 C 15.890625 -2.910156 15.507812 -1.910156 14.75 -1.140625 C 14 -0.378906 13 0 11.75 0 Z M 4.84375 -5.671875 L 4.84375 -2.484375 L 11.75 -2.484375 C 12.175781 -2.484375 12.507812 -2.613281 12.75 -2.875 C 13 -3.132812 13.125 -3.46875 13.125 -3.875 L 13.125 -4.28125 C 13.125 -4.707031 13 -5.046875 12.75 -5.296875 C 12.507812 -5.546875 12.175781 -5.671875 11.75 -5.671875 Z M 4.84375 -8.15625 L 11.1875 -8.15625 C 11.613281 -8.15625 11.953125 -8.28125 12.203125 -8.53125 C 12.453125 -8.789062 12.578125 -9.125 12.578125 -9.53125 L 12.578125 -9.953125 C 12.578125 -10.378906 12.453125 -10.710938 12.203125 -10.953125 C 11.953125 -11.203125 11.613281 -11.328125 11.1875 -11.328125 L 4.84375 -11.328125 Z M 4.84375 -8.15625"></path></g>
+</g>
+</g>
+</g>
+</symbol>
+</svg>
+<svg aria-hidden="true" height="0" style="position:absolute" width="0"><defs><lineargradient id="icoGrad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"></stop><stop offset="1" stop-color="#8e8e88"></stop></lineargradient></defs></svg>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div aria-hidden="true" class="progress" id="progress"></div>
+<header class="nav" id="nav">
+<div class="wrap nav__in">
+<a aria-label="Hustle Club, início" class="logo" href="#topo"><svg aria-hidden="true" viewbox="0 0 161.25 30.000001"><use href="#logo-mark"></use></svg></a>
+<nav aria-label="Principal" class="nav__links">
+<a href="#clube">O clube</a>
+<a href="#por-dentro">Por dentro</a>
+<a href="#mentor">Mentor</a>
+<a href="#acesso">Acesso</a>
+</nav>
+<a class="btn" href="#acesso">Fazer parte</a>
+</div>
+</header>
+<main id="conteudo">
+<section class="hero s-black" id="topo">
+<div class="wrap">
+<div aria-hidden="true" class="tv-stage">
+<div class="tv">
+<div class="tv__glow"></div>
+<div class="tv__logo">
+<div class="tv__mark">
+<svg class="g g2" viewbox="0 0 161.25 30.000001"><use href="#logo-mark"></use></svg>
+<svg class="g g1" viewbox="0 0 161.25 30.000001"><use href="#logo-mark"></use></svg>
+<svg class="base" viewbox="0 0 161.25 30.000001"><use href="#logo-mark"></use></svg>
+</div>
+<span class="tv__sub">Private club · Members only</span>
+</div>
+<div class="tv__noise"></div>
+<div class="tv__scan"></div>
+<div class="tv__band"></div>
+<div class="tv__vig"></div>
+</div>
+</div>
+<div class="hero__copy">
+<span class="tag">// PRIVATE CLUB FOR DIGITAL HUSTLERS</span>
+<h1 class="h-xl">BEM-VINDO AO CLUBE QUE CONECTA VOCÊ ÀS GRANDES MENTES DO MERCADO DIGITAL.</h1>
+<p class="mono">Um ecossistema privado criado para quem deseja ter acesso à inteligência de quem vende milhões, às ofertas e estruturas que já foram validadas no mercado e às conexões que fazem a diferença na construção de grandes operações.</p><p class="mono mono--hi"><strong>Você não precisa começar do zero. Muito menos sozinho.</strong></p>
+<div class="btn-row">
+<a class="btn" href="#acesso">QUERO MINHA CHAVE DE ACESSO <span class="arr">→</span></a>
+<span class="micro">Chave anual · 12x de R$ 103,12 ou R$ 997 à vista</span>
+</div>
+<p class="hero-pillars">INTELLIGENCE / STRUCTURE / PERFORMANCE / NETWORK</p></div>
+</div>
+</section>
+<div aria-hidden="true" class="ticker">
+<div class="ticker__track">
+<ul><li>Private Club</li><li>Vendas em Dólar</li><li>Ofertas Validadas</li><li>Estruturas Prontas</li><li>Tráfego Avançado</li><li>Direct Response</li><li>High-Level Networking</li><li>Hustle Together</li><li>Never Alone.</li></ul>
+<ul><li>Private Club</li><li>Vendas em Dólar</li><li>Ofertas Validadas</li><li>Estruturas Prontas</li><li>Tráfego Avançado</li><li>Direct Response</li><li>High-Level Networking</li><li>Hustle Together</li><li>Never Alone.</li></ul>
+</div>
+</div>
+<section aria-labelledby="t-letter" class="s-ivory sec" id="clube">
+<div class="wrap letter">
+<div class="letter__side stack-m rv">
+<span class="tag">// LETTER FROM THE FOUNDER</span>
+<h2 class="h-l" id="t-letter">Por que criei o Hustle Club.</h2>
+</div>
+<div class="letter__body"><p class="mono">Eu não vou começar com aquele papo de liberdade financeira e trabalhar de qualquer lugar do mundo. Você já ouviu isso mil vezes e sabe que não é assim que funciona.</p><p class="mono">Mas existe uma coisa que aprendi ao longo da minha trajetória no mercado digital: o acesso certo pode mudar completamente o jogo.</p><p class="mono">Enquanto algumas pessoas passam semanas tentando descobrir o que vender, outras já têm acesso aos produtos que estão sendo validados no mercado.</p><p class="mono">Enquanto algumas estão construindo uma oferta do zero, outras já têm estruturas prontas para operar.</p><p class="mono">Enquanto algumas tentam descobrir sozinhas por que suas campanhas não funcionam, outras têm pessoas experientes olhando para os seus números e ajudando a identificar o que precisa mudar.</p><p class="mono">Essas pessoas não necessariamente sabem tudo.</p><p class="mono">Elas simplesmente têm acesso ao que outras ainda estão tentando descobrir.</p><p class="mono">E estar ao lado das pessoas certas não muda apenas o jogo de quem está começando. Muda também o jogo de quem já está no mercado e de quem chegou ao topo.</p><p class="mono">Grandes operações nascem de conversas, conexões, novas estratégias e oportunidades compartilhadas entre pessoas que enxergam o mercado de maneiras diferentes.</p><p class="mono"><strong>Quanto mais você cresce, mais importante se torna a mesa em que você está sentado.</strong></p><p class="mono">Foi por isso que criei o Hustle Club.</p><p class="mono">Decidi abrir parte do nosso ecossistema e reunir, em um único ambiente, o conhecimento, as estratégias, as estruturas e as pessoas que fazem parte da construção das nossas operações.</p><p class="mono">Aqui, você vai aprender a criar suas próprias ofertas, vender em dólar, identificar produtos validados e desenvolver estratégias avançadas de tráfego.</p><p class="mono">Mas não vai precisar construir absolutamente tudo antes de começar.</p><p class="mono">Você também terá acesso a produtos que nossa equipe minerou, ofertas validadas prontas para rodar e aos estrategistas que vivem os desafios desse mercado todos os dias.</p><p class="mono">Não quero que você tenha acesso apenas ao que fazemos.</p><p class="mono">Quero que você entenda como pensamos.</p><p class="mono">Porque receber uma estrutura pronta pode mudar o seu ponto de partida.</p><p class="mono">Mas aprender a pensar como quem construiu essa estrutura pode mudar toda a sua trajetória.</p><p class="mono"><strong>Mais do que um curso. É um lugar para pertencer, construir e crescer.</strong></p><p class="mono">Bem-vindo ao Hustle Club.</p><p class="sig">Luiz Brito<span>Fundador do Hustle Club</span></p></div>
+</div>
+</section>
+<section aria-labelledby="t-onde" class="s-black sec" id="onde">
+<div class="wrap spaces">
+<div>
+<div class="stack-m rv">
+<span class="tag">// ALWAYS CONNECTED</span>
+<h2 class="h-l" id="t-onde">Online, todos os dias.</h2>
+<p class="mono">O Hustle Club é uma comunidade privada de empreendedores, operadores e estrategistas conectados pelo mesmo objetivo: construir grandes operações no mercado digital.</p><p class="mono">O clube funciona online, em três ambientes que conectam conhecimento, execução e networking.</p></div>
+<ol class="places">
+<li class="rv"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8.5 7.5c2.3-.7 4.7-.7 7 0M7 17c3.2 1.3 6.8 1.3 10 0"></path><path d="M6.2 6.6C4.6 9 3.8 11.7 4 14.6c1.3 1.1 2.8 1.9 4.4 2.4l1-1.9m8.4-8.5C19.4 9 20.2 11.7 20 14.6c-1.3 1.1-2.8 1.9-4.4 2.4l-1-1.9"></path><circle cx="9.3" cy="12.3" r="1.1"></circle><circle cx="14.7" cy="12.3" r="1.1"></circle></svg></span><span class="n">01</span><div><h3 class="h-s">Comunidade no Discord</h3><p class="mono"><em>A casa do clube.</em></p><p class="mono">Tenha acesso direto aos estrategistas do ecossistema, canais organizados por assunto, discussões sobre ofertas, mineração de produtos, copywriting, tráfego e escala.</p><p class="mono">Compartilhe suas dúvidas, abra suas campanhas, acompanhe as oportunidades do mercado e trabalhe ao lado de outros membros na sala de trabalho por voz e câmera.</p></div></li>
+<li class="rv" style="--d:.08s"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="13" x="3" y="6"></rect><path d="m16 10 5-3v10l-5-3z"></path></svg></span><span class="n">02</span><div><h3 class="h-s">Mentoria em grupo ao vivo</h3><p class="mono"><em>O cérebro por trás das decisões.</em></p><p class="mono">Duas vezes por mês, durante 6 meses, Luiz Brito abre a sala para analisar as operações dos membros.</p><p class="mono">Campanhas abertas na tela, ofertas analisadas, criativos discutidos e decisões tomadas a partir de números reais.</p><p class="mono">Você acompanha não apenas o que precisa ser feito, mas o raciocínio por trás de cada decisão.</p><p class="mono">Tudo fica gravado na área de membros.</p></div></li>
+<li class="rv" style="--d:.16s"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.6 18.8z"></path><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.2 1.8.8-.3 1.6c-3.8.3-7.7-3.6-7.4-7.4l1.6-.3.8 1.8z"></path></svg></span><span class="n">03</span><div><h3 class="h-s">Grupo no WhatsApp</h3><p class="mono"><em>Networking na palma da mão.</em></p><p class="mono">Um ambiente privado para conexões, discussões sobre o mercado, troca de experiências, novas oportunidades e possíveis parcerias de negócio.</p><p class="mono">As pessoas certas, a uma mensagem de distância.</p></div></li>
+</ol>
+
+<p class="mono">Encontros presenciais podem acontecer, mas não são o centro da experiência.</p><p class="mono"><strong>O clube vive no online, todos os dias.</strong></p></div>
+<figure class="vhs vhs--ui rv" data-tc="00:14:38" style="--d:.1s">
+<div aria-hidden="true" class="dc">
+<div class="dc__rail"><span class="dc__srv">HC</span><span class="dc__dot"></span><span class="dc__dot"></span></div>
+<div class="dc__side">
+<p class="dc__name">Hustle Club</p>
+<p class="dc__cat">Boas-vindas</p>
+<p class="dc__ch"># regras-do-clube</p>
+<p class="dc__ch"># apresente-se</p>
+<p class="dc__cat">Mentoria</p>
+<p class="dc__ch"># próxima-mentoria</p>
+<p class="dc__ch"># mentorias-gravadas</p>
+<p class="dc__cat">Trabalho</p>
+<p class="dc__ch dc__ch--live">Sala de trabalho <i></i></p>
+<p class="dc__cat">Resultados</p>
+<p class="dc__ch"># mural-de-conquistas</p>
+<p class="dc__cat">Munição</p>
+<p class="dc__ch"># ofertas-antecipadas</p>
+<p class="dc__ch"># criativos-da-semana</p>
+</div>
+<div class="dc__main">
+<p class="dc__title"># mural-de-conquistas</p>
+<div class="dc__msg"><span class="dc__av"></span><div><span class="dc__l w60"></span><span class="dc__l w90"></span><span class="dc__tag">Primeira venda</span></div></div>
+<div class="dc__msg"><span class="dc__av"></span><div><span class="dc__l w40"></span><span class="dc__l w75"></span><span class="dc__tag">14 vendas</span></div></div>
+<div class="dc__msg"><span class="dc__av"></span><div><span class="dc__l w55"></span><span class="dc__l w85"></span><span class="dc__l w50"></span></div></div>
+</div>
+</div>
+<figcaption>Representação ilustrativa</figcaption>
+</figure>
+</div>
+</section>
+<section aria-label="O problema" class="s-ivory sec statement-sec">
+<div class="wrap statement"><p data-fill="">Você pode construir algo seu sem precisar começar tudo do zero.</p><div class="statement-detail stack-s"><p class="mono">Existem duas grandes vantagens que podem mudar o seu ponto de partida no mercado digital.</p><p class="mono"><strong>A estrutura de quem já construiu.</strong></p><p class="mono"><strong>A inteligência de quem sabe construir.</strong></p><p class="mono">Dentro do Hustle Club, você tem acesso aos dois.</p><p class="mono">Aprenda a criar ofertas próprias enquanto tem acesso a ofertas que já foram validadas.</p><p class="mono">Aprenda a tomar suas próprias decisões enquanto acompanha o raciocínio de grandes operadores.</p><p class="mono">Aprenda a vender enquanto desenvolve a capacidade de construir suas próprias operações.</p><p class="mono">Você não precisa escolher entre aprender a construir ou receber algo pronto.</p><p class="mono"><strong>Tenha acesso ao que já funciona. Entenda por que funciona. Aprenda a construir o seu.</strong></p></div></div>
+</section>
+<section aria-labelledby="t-codigo" class="s-ivory alt sec">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// THE HUSTLE CODE</span>
+<h2 class="h-l" id="t-codigo">Cinco regras que todo membro conhece.</h2>
+<p class="mono">Não é apenas o que existe dentro de um clube que o torna diferente.</p><p class="mono">É a maneira como as pessoas pensam, trabalham e evoluem juntas.</p></div>
+<ol class="code">
+<li class="rv"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="13" x="3" y="6"></rect><path d="m16 10 5-3v10l-5-3z"></path></svg></span><span class="n">I</span><div><h3 class="h-s">Câmera ligada.</h3><p class="mono">Aqui se trabalha junto, não se assiste.</p><p class="mono">A sala de trabalho fica aberta e cada um toca a própria operação ao lado dos outros.</p></div></li>
+<li class="rv"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 20V11m6 9V5m6 15v-7m5 7H3"></path></svg></span><span class="n">II</span><div><h3 class="h-s">Números na mesa.</h3><p class="mono">Quem mostra os números recebe ajuda de verdade.</p><p class="mono">Na mentoria, a sua campanha aberta vale mais do que horas de teoria.</p></div></li>
+<li class="rv"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M7 6H4a3 3 0 0 0 3 4m10-4h3a3 3 0 0 1-3 4M12 14v4m-4 3h8"></path></svg></span><span class="n">III</span><div><h3 class="h-s">Venda se posta.</h3><p class="mono">Cada venda representa um degrau vencido.</p><p class="mono">Compartilhe suas conquistas e acompanhe a evolução de quem está construindo ao seu lado.</p></div></li>
+<li class="rv"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"></path></svg></span><span class="n">IV</span><div><h3 class="h-s">Ninguém trava sozinho.</h3><p class="mono">Uma dúvida não precisa se transformar em semanas de tentativas.</p><p class="mono">Compartilhe o problema com os estrategistas, com o time e com quem já passou por situações semelhantes.</p></div></li>
+<li class="rv"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></span><span class="n">V</span><div><h3 class="h-s">Quem chega antes colhe antes.</h3><p class="mono">As novas ofertas chegam primeiro aos membros.</p><p class="mono">Nesse mercado, timing é tudo.</p><p class="mono"><strong>Hustle together. Never alone.</strong></p></div></li>
+</ol>
+</div>
+</section>
+<section aria-labelledby="t-dentro" class="s-green sec" id="por-dentro">
+<div class="wrap">
+<div class="dentro-head dentro-head--solo">
+<div class="stack-m rv">
+<span class="tag">// INSIDE THE CLUB</span>
+<h2 class="h-l" id="t-dentro">Tudo que você encontra do outro lado da porta.</h2>
+<p class="mono">Um ecossistema completo de conhecimento, estruturas, estratégias, oportunidades e conexões.</p><p class="mono">Organizado em quatro grandes pilares para acompanhar sua evolução, independentemente do tamanho da operação que você possui hoje.</p><p class="mono"><strong>Intelligence. Structure. Performance. Network.</strong></p></div>
+</div>
+
+<div class="pillar-v5 rv"><div class="pillar-heading"><span class="tag">PILAR 01 — INTELLIGENCE</span><h3 class="h-l">A inteligência de quem vende milhões.</h3><p class="mono">Acesse o conhecimento e o raciocínio das pessoas por trás das operações.</p><p class="mono">Não aprenda apenas o que elas fazem. Entenda por que fazem, como enxergam o mercado e quais critérios utilizam para tomar decisões.</p></div><div class="pillar-items"><article class="pillar-item"><span class="n">01</span><div><h4 class="h-m">Acesso direto aos estrategistas do ecossistema</h4><p class="mono"><em>As grandes mentes, mais perto de você.</em></p><p class="mono">Tenha acesso aos profissionais responsáveis por analisar mercados, identificar oportunidades, construir ofertas, desenvolver criativos e operar campanhas dentro do nosso ecossistema.</p><p class="mono">Entenda como eles avaliam um produto antes de investir.</p><p class="mono">Como identificam os pontos fortes de uma oferta.</p><p class="mono">Como interpretam os números de uma campanha.</p><p class="mono">Como reconhecem os gargalos de uma operação.</p><p class="mono">E como avaliam as possibilidades de escala.</p><p class="mono">Você pode compartilhar dúvidas, discutir estratégias e desenvolver uma visão mais ampla sobre as decisões que precisa tomar.</p><p class="mono">Porque, muitas vezes, o que separa uma operação estagnada de uma nova oportunidade é a maneira como alguém está olhando para ela.</p></div></article><article class="pillar-item"><span class="n">02</span><div><h4 class="h-m">Mentoria Quinzenal ao Vivo</h4><p class="mono"><em>O coração do clube.</em></p><p class="mono">Duas vezes por mês, durante 6 meses, você participa de encontros de duas horas ao vivo com Luiz Brito.</p><p class="mono">As operações dos membros são abertas na tela.</p><p class="mono">Ofertas analisadas. Criativos discutidos. Campanhas revisadas. Métricas interpretadas. Estratégias avaliadas.</p><p class="mono">Você acompanha o raciocínio utilizado para analisar cada situação e pode levar os desafios da sua própria operação para discussão.</p><p class="mono">São 12 encontros previstos, totalizando 24 horas de mentoria em grupo.</p><p class="mono">Tudo fica gravado para você rever durante o seu período de acesso.</p></div></article><article class="pillar-item"><span class="n">03</span><div><h4 class="h-m">Copywriting &amp; Direct Response</h4><p class="mono"><em>Entenda o que faz uma oferta vender.</em></p><p class="mono">Tenha acesso a uma curadoria de conteúdos de alto nível sobre copywriting e marketing de resposta direta.</p><p class="mono">Aprenda a analisar ofertas validadas, identificar mecanismos, compreender desejos do mercado e desenvolver argumentos de venda.</p><p class="mono">Da construção de uma Big Idea à criação de headlines.</p><p class="mono">Da estrutura de uma oferta ao desenvolvimento de criativos e páginas de vendas.</p><p class="mono">Mais do que conhecer fórmulas de copywriting, desenvolva o raciocínio estratégico necessário para construir suas próprias ofertas.</p></div></article><article class="pillar-item"><span class="n">04</span><div><h4 class="h-m">Imersões com Especialistas</h4><p class="mono"><em>Diferentes mentes. Novas perspectivas.</em></p><p class="mono">Especialistas convidados para compartilhar conhecimentos e estratégias sobre tráfego, copywriting, produtos, ofertas e escala.</p><p class="mono">Tenha contato com profissionais que enxergam o mercado de maneiras diferentes e amplie sua capacidade de identificar oportunidades e solucionar problemas.</p></div></article></div></div><div class="pillar-v5 rv"><div class="pillar-heading"><span class="tag">PILAR 02 — STRUCTURE</span><h3 class="h-l">As estruturas de quem já construiu.</h3><p class="mono">Você não precisa passar por todas as etapas sozinho antes de colocar uma operação no ar.</p><p class="mono">Dentro do Hustle Club, você tem acesso a produtos minerados, ofertas validadas e estruturas disponibilizadas pelo nosso ecossistema.</p></div><div class="pillar-items"><article class="pillar-item"><span class="n">05</span><div><h4 class="h-m">Mineração de Produtos Validados</h4><p class="mono"><em>Pare de procurar no escuro.</em></p><p class="mono">Nossa equipe realiza um trabalho de inteligência competitiva, analisando produtos, anúncios, tendências e ofertas que já demonstraram demanda no mercado.</p><p class="mono">Você recebe acesso às oportunidades identificadas nesse processo.</p><p class="mono">Em vez de passar semanas tentando descobrir o que vender, você começa com referências concretas de produtos que já estão movimentando o mercado.</p><p class="mono">Além disso, aprende a realizar sua própria mineração.</p><p class="mono">A identificar sinais de validação.</p><p class="mono">A analisar o potencial de um produto.</p><p class="mono">A compreender o que torna uma oferta interessante.</p><p class="mono">E a transformar essas informações em novas oportunidades de negócio.</p><p class="mono"><strong>Menos tempo procurando o que vender. Mais tempo construindo.</strong></p></div></article><article class="pillar-item"><span class="n">06</span><div><h4 class="h-m">Ofertas Validadas Prontas para Rodar</h4><p class="mono"><em>Não comece de uma página em branco.</em></p><p class="mono">Tenha acesso a ofertas desenvolvidas e validadas, disponibilizadas para operação dentro do ecossistema.</p><p class="mono">Estruturas que já passaram por um processo de construção e validação e que você poderá aproveitar conforme as condições de cada oferta.</p><p class="mono">Você pode começar operando uma estrutura pronta enquanto aprende a construir a sua própria.</p><p class="mono">Ou, caso já tenha uma operação rodando, explorar novas ofertas para ampliar suas possibilidades de negócio.</p><p class="mono">O objetivo é permitir que você concentre mais tempo na execução, nos testes e nas decisões da sua operação, sem precisar reconstruir cada elemento do zero.</p><p class="mono"><strong>Você recebe estrutura para operar enquanto aprende a construir suas próprias estruturas.</strong></p></div></article><article class="pillar-item"><span class="n">07</span><div><h4 class="h-m">Inteligência de Criativos</h4><p class="mono"><em>Veja o que está movimentando o mercado.</em></p><p class="mono">Tenha acesso a referências de criativos, argumentos, abordagens e formatos utilizados em campanhas e ofertas identificadas pelo nosso ecossistema.</p><p class="mono">Estude os mecanismos de comunicação, entenda como diferentes ofertas são apresentadas e utilize esses aprendizados para desenvolver seus próprios testes.</p><p class="mono">Não é apenas descobrir o que está funcionando.</p><p class="mono">É entender o que existe por trás disso.</p></div></article></div></div><div class="pillar-v5 rv"><div class="pillar-heading"><span class="tag">PILAR 03 — PERFORMANCE</span><h3 class="h-l">O conhecimento para construir suas próprias operações.</h3><p class="mono">Ter acesso a uma estrutura pronta é uma vantagem.</p><p class="mono">Desenvolver a capacidade de identificar oportunidades, construir ofertas e tomar decisões é o que permite que você continue criando novas operações ao longo da sua trajetória.</p></div><div class="pillar-items"><article class="pillar-item"><span class="n">08</span><div><h4 class="h-m">Formação em Vendas Globais</h4><p class="mono"><em>Aprenda a vender em dólar.</em></p><p class="mono">Uma formação voltada para quem deseja construir suas próprias operações de marketing de resposta direta e explorar o mercado internacional.</p><p class="mono">Aprenda o processo de identificação de produtos validados, análise de mercado, construção de ofertas e desenvolvimento de estratégias para vender fora do Brasil.</p><p class="mono">Da mineração de produtos à estruturação da sua oferta.</p><p class="mono">Da comunicação à preparação das campanhas.</p><p class="mono">Da primeira operação à exploração de novos mercados.</p><p class="mono">Você aprende a transformar referências de mercado em estruturas próprias e desenvolver operações que não dependam exclusivamente do mercado brasileiro.</p><p class="mono"><strong>O mundo não termina no Brasil. Sua operação também não precisa terminar.</strong></p></div></article><article class="pillar-item"><span class="n">09</span><div><h4 class="h-m">Tráfego Pago Avançado</h4><p class="mono"><em>Aprenda a pensar como um operador.</em></p><p class="mono">Tenha acesso a estratégias de tráfego pago para construir, validar e escalar operações no Brasil e nos Estados Unidos.</p><p class="mono">Aprenda a estruturar campanhas, desenvolver testes, analisar métricas, validar criativos e avaliar oportunidades de escala.</p><p class="mono">Entenda o que observar antes de aumentar o investimento, quando revisar uma estratégia e como identificar os gargalos que podem estar comprometendo o desempenho de uma campanha.</p><p class="mono">Não se trata apenas de aprender a subir anúncios.</p><p class="mono">Trata-se de desenvolver a capacidade de interpretar números e tomar melhores decisões com o dinheiro que você coloca dentro de uma operação.</p><p class="mono"><strong>No Brasil ou nos Estados Unidos. Em reais ou em dólar.</strong></p></div></article><article class="pillar-item"><span class="n">10</span><div><h4 class="h-m">Biblioteca Exclusiva</h4><p class="mono"><em>Conhecimento que acompanha sua evolução.</em></p><p class="mono">Uma curadoria de conteúdos sobre mentalidade, marketing de resposta direta, investimentos, gestão empresarial e estratégias de negócio.</p><p class="mono">Tenha acesso a conhecimentos e aprendizados de mentorias de alto nível, organizados em um único ambiente para consultar e aplicar conforme os desafios da sua operação evoluem.</p><p class="mono">Da construção da primeira oferta aos desafios de administrar uma empresa.</p></div></article></div></div><div class="pillar-v5 rv"><div class="pillar-heading"><span class="tag">PILAR 04 — NETWORK</span><h3 class="h-l">As conexões que fazem a diferença.</h3><p class="mono">O ambiente em que você está influencia as conversas que você tem, as ideias que você conhece e as oportunidades às quais você tem acesso.</p><p class="mono">Isso vale para quem está buscando a primeira venda.</p><p class="mono">E continua valendo para quem já está no topo do mercado.</p></div><div class="pillar-items"><article class="pillar-item"><span class="n">11</span><div><h4 class="h-m">Sala de Trabalho Conjunto</h4><p class="mono"><em>Seu novo escritório não tem endereço.</em></p><p class="mono">Uma sala no Discord onde os membros ligam câmera e microfone, compartilham telas e trabalham juntos, cada um em um canto do Brasil.</p><p class="mono">Enquanto você constrói uma oferta, outro membro está analisando números.</p><p class="mono">Enquanto você desenvolve um criativo, alguém está discutindo uma estratégia de tráfego.</p><p class="mono">Você pode compartilhar sua tela, conversar sobre uma dúvida e voltar à execução.</p><p class="mono">Um escritório online cheio de pessoas que vivem o mesmo jogo que você.</p></div></article><article class="pillar-item"><span class="n">12</span><div><h4 class="h-m">Comunidade Privada</h4><p class="mono"><em>Gente que fala a sua língua.</em></p><p class="mono">Um espaço para discutir estratégias, compartilhar experiências, conhecer novas perspectivas e trocar informações com pessoas que estão construindo suas próprias operações.</p><p class="mono">Desde quem está começando até operadores que já enfrentam os desafios da escala.</p><p class="mono">Aqui, você encontra pessoas que entendem o que significa construir um negócio no digital.</p></div></article><article class="pillar-item"><span class="n">13</span><div><h4 class="h-m">Networking no WhatsApp</h4><p class="mono"><em>As pessoas certas, na sua lista de contatos.</em></p><p class="mono">Um grupo privado para troca de experiências, discussões sobre o mercado, oportunidades e possíveis parcerias de negócio.</p><p class="mono">Uma conversa pode apresentar uma nova estratégia.</p><p class="mono">Uma conexão pode abrir uma nova oportunidade.</p><p class="mono">Uma parceria pode dar origem a uma nova operação.</p></div></article><article class="pillar-item"><span class="n">14</span><div><h4 class="h-m">Mural de Conquistas</h4><p class="mono"><em>Cada venda conta uma história.</em></p><p class="mono">Um espaço para compartilhar campanhas, vendas, conquistas e novos marcos da sua operação.</p><p class="mono">Quem está começando acompanha a evolução de quem já percorreu parte do caminho.</p><p class="mono">Quem já vende compartilha experiências e conquistas com pessoas que entendem os desafios de crescer.</p><p class="mono">Da primeira venda aos grandes resultados.</p><p class="mono"><strong>Aqui, toda evolução importa.</strong></p></div></article></div></div></div>
+</section>
+<section aria-labelledby="t-bonus" class="s-black sec">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// MEMBERS ONLY</span>
+<h2 class="h-l" id="t-bonus">Três privilégios que só existem aqui.</h2>
+<p class="mono">Além de todo o ecossistema Hustle Club, os membros recebem acesso a três vantagens exclusivas.</p></div>
+<ol class="bonus">
+<li class="rv"><span class="ico ico--dark"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"></path></svg></span><span class="n">Privilégio 01</span><h3 class="h-m">Estratégia Oculta de Tráfego Direto</h3><p class="mono"><em>SÓ AQUI</em></p><p class="mono">Tenha acesso à estratégia utilizada na operação do Luiz para explorar novas possibilidades de aquisição e escala.</p><p class="mono">Uma abordagem que amplia sua visão sobre o tráfego pago e apresenta alternativas às estratégias convencionais utilizadas pelo mercado.</p><p class="mono">Uma camada adicional de inteligência para quem deseja desenvolver operações mais sofisticadas.</p><p class="mono"><strong>Exclusivo para membros.</strong></p></li>
+<li class="rv" style="--d:.1s"><span class="ico ico--dark"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M13 3 5 13.5h5.5L11 21l8-11h-5.5z"></path></svg></span><span class="n">Privilégio 02</span><h3 class="h-m">Acesso Antecipado às Ofertas Novas</h3><p class="mono"><em>COMISSÃO DE MEMBRO</em></p><p class="mono">Quando nossa equipe desenvolve uma nova oferta, os membros do Hustle Club recebem acesso antes da abertura para os demais afiliados.</p><p class="mono">Você pode conhecer a oportunidade, preparar suas campanhas e começar a operar com as condições diferenciadas de comissão disponibilizadas ao clube.</p><p class="mono">Além de aprender a construir seus próprios produtos, você tem acesso às oportunidades comerciais desenvolvidas dentro do nosso ecossistema.</p><p class="mono"><strong>Nesse mercado, timing é tudo. Quem chega antes colhe antes.</strong></p></li>
+<li class="rv is-locked" style="--d:.2s"><span class="ico ico--dark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="9" rx="1.5" width="14" x="5" y="11"></rect><path d="M8 11V7.5a4 4 0 0 1 8 0V11"></path></svg></span><span class="n">Privilégio 03</span><h3 class="h-m">Programa de Aceleração</h3><p class="mono"><em>DESBLOQUEIA AO PASSAR DE R$ 50 MIL/MÊS</em></p><p class="mono">Existe um momento em que o próximo nível da sua operação não depende apenas de vender mais.</p><p class="mono">Depende de construir uma empresa capaz de sustentar esse crescimento.</p><p class="mono">Aprenda a contratar as pessoas certas, delegar atividades, estruturar processos e automatizar tarefas que consomem seu tempo.</p><p class="mono">De operador a empresário.</p><p class="mono">Inclui mais de R$ 5.000 em descontos em ferramentas de escala e organização.</p></li>
+</ol>
+</div>
+</section>
+<section aria-labelledby="t-degraus" class="s-ivory sec">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// YOUR NEXT LEVEL</span>
+<h2 class="h-l" id="t-degraus">Todo membro tem um degrau.</h2>
+<p class="mono">A mesa é a mesma.</p><p class="mono">O próximo nível é diferente para cada um.</p><p class="mono">Não importa se você está buscando sua primeira venda, tentando encontrar consistência ou construindo uma operação internacional.</p><p class="mono">O clube organiza o próximo passo com conhecimento, estrutura, mentoria, comunidade e novas oportunidades.</p></div>
+<ol class="steps">
+<li class="rv"><span class="n">DEGRAU 01</span><h3 class="h-m">Fazer a primeira venda.</h3><p class="mono"><em>Produto · Oferta · Estrutura · Primeira campanha</em></p><p class="mono">Aprenda a identificar produtos validados, construir sua primeira oferta e colocar uma campanha no ar.</p><p class="mono">Ou comece com uma das estruturas prontas disponibilizadas pelo ecossistema enquanto desenvolve sua capacidade de construir operações próprias.</p><p class="mono">Tenha acesso ao conhecimento e às pessoas que podem orientar suas decisões antes de investir.</p><p class="mono"><strong>Próximo passo:</strong> leve sua oferta ou estratégia inicial para a próxima mentoria ao vivo.</p></li>
+<li class="rv" style="--d:.1s"><span class="n">DEGRAU 02</span><h3 class="h-m">Chegar nas 14 vendas.</h3><p class="mono"><em>Copywriting · Criativos · Métricas · Constância</em></p><p class="mono">Transforme os aprendizados da primeira venda em uma estratégia de crescimento.</p><p class="mono">Aprenda a identificar gargalos, desenvolver novos criativos, aprimorar sua oferta e interpretar os números da sua operação.</p><p class="mono">Tenha acesso às estratégias e ao raciocínio de operadores que já enfrentaram desafios semelhantes.</p><p class="mono"><strong>Próximo passo:</strong> abra suas métricas na sala de trabalho e peça uma revisão.</p></li>
+<li class="rv" style="--d:.2s"><span class="n">DEGRAU 03</span><h3 class="h-m">Fazer 14 vendas por dia.</h3><p class="mono"><em>Escala · Novas ofertas · Tráfego avançado · Mercado internacional</em></p><p class="mono">Para quem já possui uma operação validada e deseja explorar novas possibilidades de crescimento.</p><p class="mono">Desenvolva estratégias avançadas de tráfego, encontre novas ofertas, explore mercados internacionais e amplie suas conexões com outros operadores.</p><p class="mono">O próximo nível pode estar em uma nova estratégia, uma nova oferta, um novo mercado ou uma nova parceria.</p><p class="mono"><strong>Próximo passo:</strong> leve sua estratégia de escala para discussão com o ecossistema.</p></li>
+</ol>
+</div>
+</section>
+<section aria-labelledby="t-mentor" class="s-black sec" id="mentor">
+<div class="wrap host host--solo">
+<div class="stack-m">
+<span class="tag rv">// MEET YOUR HOST</span>
+<h2 class="h-l rv" id="t-mentor">Quem abre a sala é Luiz Brito.</h2>
+
+<p class="mono">Luiz começou como menor aprendiz em uma fábrica, passou por um call center de cobrança e tentou diferentes caminhos na internet antes de colocar sua primeira oferta global no ar.</p><p class="mono">Hoje, são mais de R$ 5 milhões vendidos para fora do Brasil, recebendo em dólar.</p><p class="mono">Mas dentro do Hustle Club, você não tem acesso apenas ao conhecimento que ele acumulou ao longo desse caminho.</p><p class="mono">Você acompanha como ele pensa.</p><p class="mono">Como analisa uma oferta.</p><p class="mono">Como enxerga uma campanha.</p><p class="mono">Como interpreta os números.</p><p class="mono">E como discute as decisões que fazem parte de uma operação digital.</p><p class="mono">Fora daqui, uma mentoria individual com Luiz é vendida por mais de R$ 20 mil.</p><p class="mono">Dentro do Hustle Club, ele está com os membros duas vezes por mês, ao vivo, nas mentorias em grupo.</p><dl class="host__facts"><div><dt>Vendidos internacionalmente, recebendo em dólar.</dt><dd>+R$ 5 MILHÕES</dd></div><div><dt>Valor da mentoria individual.</dt><dd>+R$ 20 MIL</dd></div><div><dt>De mentoria ao vivo com os membros.</dt><dd>12 ENCONTROS</dd></div></dl><h3 class="h-m">As mentes por trás do ecossistema.</h3><p class="mono">Além do Luiz, você terá acesso aos estrategistas e especialistas que fazem parte do nosso ecossistema.</p><p class="mono">Profissionais que vivem os desafios de construir, validar e escalar operações no mercado digital.</p><div class="strategy-grid"><article><div class="media-pending">FOTO DO ESTRATEGISTA</div><h4>[Nome]</h4><p class="mono">[Especialidade e experiência comprovada]</p></article><article><div class="media-pending">FOTO DO ESTRATEGISTA</div><h4>[Nome]</h4><p class="mono">[Especialidade e experiência comprovada]</p></article><article><div class="media-pending">FOTO DO ESTRATEGISTA</div><h4>[Nome]</h4><p class="mono">[Especialidade e experiência comprovada]</p></article></div><p class="mono"><strong>Diferentes experiências. Diferentes especialidades. Uma inteligência compartilhada.</strong></p></div>
+</div>
+</section>
+<section aria-labelledby="t-proxima" class="s-green sec--t" id="proxima" style="background:var(--green-deep)">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// THE NEXT SESSION — MEMBERS ONLY</span>
+<h2 class="h-l" id="t-proxima">Traga sua campanha aberta.</h2>
+<p class="mono">Uma coisa é assistir a uma aula sobre tráfego, copywriting ou construção de ofertas.</p><p class="mono">Outra é acompanhar como um operador experiente analisa uma situação real e toma uma decisão.</p><p class="mono">Na mentoria ao vivo, as operações dos membros entram na tela.</p><p class="mono">O problema está no criativo?</p><p class="mono">Na oferta?</p><p class="mono">Na campanha?</p><p class="mono">Na estrutura?</p><p class="mono">Ou na maneira como os números estão sendo interpretados?</p><p class="mono">São duas horas para discutir situações reais, acompanhar diferentes análises e levar os desafios da sua própria operação.</p><p class="mono">Se você está começando, traga sua ideia, seu produto ou sua primeira oferta.</p><p class="mono">Se você já vende, traga suas campanhas, seus números e sua estratégia de crescimento.</p><p class="mono"><strong>Não importa em qual degrau você está. Traga o seu próximo desafio.</strong></p></div>
+<dl class="live rv" style="--raise:var(--green)"><div><dt>Data</dt><dd>[Dia e data]</dd></div><div><dt>Horário</dt><dd>[Horário de Brasília]</dd></div><div><dt>Formato</dt><dd>Ao vivo e online</dd></div><div><dt>Duração</dt><dd>120 minutos</dd></div><div><dt>Gravação</dt><dd>Área de membros</dd></div></dl>
+<div class="btn-row rv" style="margin-top:36px">
+<a class="btn" href="#acesso">Quero estar na próxima <span aria-hidden="true" class="arr">→</span></a>
+<span class="micro">Próxima mentoria em [X dias e X horas].</span>
+</div>
+</div>
+</section>
+<section aria-labelledby="t-com" class="s-ivory sec" id="comunidade">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// THE CLUB IS ALIVE</span>
+<h2 class="h-l" id="t-com">Tem gente trabalhando agora mesmo.</h2>
+<p class="mono">Produtos sendo minerados.</p><p class="mono">Ofertas sendo construídas.</p><p class="mono">Criativos sendo desenvolvidos.</p><p class="mono">Campanhas sendo analisadas.</p><p class="mono">Estratégias sendo discutidas.</p><p class="mono">O Hustle Club não é um ambiente que existe apenas quando uma mentoria começa.</p><p class="mono">É um clube que vive todos os dias através das pessoas que fazem parte dele.</p></div>
+<div class="com">
+<article class="rv"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="13" x="3" y="6"></rect><path d="m16 10 5-3v10l-5-3z"></path></svg></span><h3 class="h-s">Sala de trabalho ao vivo</h3><p class="mono">Membros trabalhando lado a lado, compartilhando telas, discutindo estratégias e construindo suas próprias operações.</p><p class="mono">[Imagem ou vídeo real da sala de trabalho]</p></article>
+<article class="rv" style="--d:.1s"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"></path></svg></span><h3 class="h-s">Acesso aos estrategistas</h3><p class="mono">Discussões reais sobre ofertas, tráfego, copywriting, campanhas e decisões operacionais.</p><p class="mono">[Prints autorizados de discussões reais]</p></article>
+<article class="rv" style="--d:.2s"><span class="ico"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M7 6H4a3 3 0 0 0 3 4m10-4h3a3 3 0 0 1-3 4M12 14v4m-4 3h8"></path></svg></span><h3 class="h-s">Mural de conquistas</h3><p class="mono">Campanhas no ar, primeiras vendas, novos resultados e conquistas compartilhadas por quem está colocando o conhecimento em prática.</p><p class="mono">[Registros reais de conquistas dos membros]</p></article>
+</div>
+<p class="pulse rv"><i aria-hidden="true"></i><span><span class="ph">X</span> membros na sala agora</span></p>
+<div class="stack-m rv" style="margin-top:clamp(96px,12vw,150px)"><h3 class="h-m">Cada venda conta uma história.</h3><p class="mono">Todo membro pode registrar seus marcos no mural.</p><p class="mono">Cada degrau vencido representa um novo momento da sua jornada.</p></div>
+<ul class="ledger"><li class="rv"><span>Primeira campanha no ar</span><span>Selo no perfil</span></li><li class="rv"><span>Primeira venda</span><span>Post no mural de conquistas</span></li><li class="rv"><span>14 vendas</span><span>Selo no perfil</span></li><li class="rv"><span>Primeiro dia com 14 vendas</span><span>Reconhecimento do clube</span></li><li class="rv"><span>R$ 50 mil por mês</span><span>Programa de Aceleração</span></li></ul>
+<p class="mono"><strong>Crescer ao lado das pessoas certas muda a maneira como você enxerga o próximo nível.</strong></p></div>
+</section>
+<section aria-labelledby="t-early" class="s-black sec">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// INTELLIGENCE BEFORE THE MARKET</span>
+<h2 class="h-l" id="t-early">Acesso às oportunidades antes de precisar encontrá-las sozinho.</h2>
+<p class="mono">Existe um trabalho de inteligência de mercado acontecendo dentro do nosso ecossistema.</p><p class="mono">Produtos sendo analisados.</p><p class="mono">Ofertas sendo estudadas.</p><p class="mono">Novas oportunidades sendo identificadas.</p><p class="mono">Estruturas sendo desenvolvidas.</p><p class="mono">Como membro do Hustle Club, você tem acesso aos resultados desse trabalho.</p></div>
+<div class="early"><article class="rv"><span class="tag">MEMBERS ONLY / 01</span><div class="media-pending vault">PREVIEW REAL PENDENTE</div><h3 class="h-m">Produtos minerados</h3><p class="mono">Produtos e oportunidades identificados através da análise de mercado e de ofertas que já demonstraram demanda.</p><p class="mono">Utilize essas referências para estudar, analisar e construir suas próprias ofertas.</p><p class="mono">[Preview real da área de produtos minerados]</p><span class="tag acc">ACESSO EXCLUSIVO</span></article><article class="rv"><span class="tag">MEMBERS ONLY / 02</span><div class="media-pending vault">PREVIEW REAL PENDENTE</div><h3 class="h-m">Ofertas validadas prontas para rodar</h3><p class="mono">Estruturas desenvolvidas e disponibilizadas para operação dentro do ecossistema.</p><p class="mono">Você pode aproveitar uma oferta pronta enquanto desenvolve a capacidade de construir as suas próprias.</p><p class="mono">[Preview real das ofertas disponibilizadas]</p><span class="tag acc">ACESSO EXCLUSIVO</span></article><article class="rv"><span class="tag">MEMBERS ONLY / 03</span><div class="media-pending vault">PREVIEW REAL PENDENTE</div><h3 class="h-m">Novas ofertas — Acesso antecipado</h3><p class="mono">As novas ofertas desenvolvidas pela nossa equipe chegam primeiro aos membros do Hustle Club.</p><p class="mono">Antes da abertura para os demais afiliados.</p><p class="mono"><strong>Nicho:</strong> revelado aos membros.</p><p class="mono"><strong>Comissão:</strong> condição exclusiva de membro.</p><p class="mono">[Preview da área de ofertas exclusivas]</p><span class="tag acc">ACESSO EXCLUSIVO</span></article><article class="rv"><span class="tag">MEMBERS ONLY / 04</span><div class="media-pending vault">PREVIEW REAL PENDENTE</div><h3 class="h-m">Inteligência de criativos</h3><p class="mono">Referências de abordagens, formatos, argumentos e criativos identificados no mercado.</p><p class="mono">Aprenda a analisar essas estruturas e transformar os aprendizados em novos testes para suas operações.</p><p class="mono">[Preview real da biblioteca de criativos]</p><span class="tag acc">ACESSO EXCLUSIVO</span></article></div>
+<p class="mono mono--hi rv" style="margin-top:40px">Tenha acesso às oportunidades enquanto aprende a identificar as suas próprias.</p>
+</div>
+</section>
+<section aria-labelledby="t-manif" class="manifesto s-green">
+<div class="wrap sec stack-l manifesto__in">
+<span class="tag rv">// THE PEOPLE MAKE THE CLUB</span>
+<h2 class="h-xl rv" id="t-manif">Cidades diferentes. O mesmo objetivo. Ninguém sozinho.</h2>
+
+<p class="mono">As pessoas certas mudam o jogo.</p><p class="mono">Não apenas de quem está começando.</p><p class="mono">Mas também de quem já está no mercado.</p><p class="mono">De quem já vende todos os dias.</p><p class="mono">De quem já possui uma operação.</p><p class="mono">De quem está construindo uma empresa.</p><p class="mono">E até de quem já chegou ao topo.</p><p class="mono">Porque nenhuma pessoa conhece todas as estratégias.</p><p class="mono">Nenhum operador enxerga todas as oportunidades.</p><p class="mono">Nenhuma empresa precisa limitar seu crescimento ao conhecimento de uma única mente.</p><p class="mono">Novas ideias nascem de conversas.</p><p class="mono">Novas perspectivas nascem de experiências compartilhadas.</p><p class="mono">Novas operações podem nascer de conexões.</p><p class="mono">O Hustle Club existe para reunir essas pessoas.</p><p class="mono">Diferentes cidades.</p><p class="mono">Diferentes histórias.</p><p class="mono">Diferentes operações.</p><p class="mono">O mesmo desejo de continuar evoluindo.</p><p class="mono">Aqui, você não precisa saber tudo.</p><p class="mono">Não precisa construir tudo do zero.</p><p class="mono">E não precisa fazer tudo sozinho.</p><p class="mono"><strong>A mesa é a mesma. O próximo nível é diferente para cada um.</strong></p><div class="rv"><a class="btn" href="#acesso">Quero meu lugar na mesa <span aria-hidden="true" class="arr">→</span></a></div><p class="mono">Hustle together. Never alone.</p></div>
+</section>
+<section aria-labelledby="t-dep" class="s-ivory sec">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// INSIDE STORIES</span>
+<h2 class="h-l" id="t-dep">Quem está dentro conta melhor.</h2>
+<p class="mono">Conheça as pessoas que fazem parte do Hustle Club.</p><p class="mono">Diferentes experiências, diferentes operações e diferentes momentos da jornada.</p><p class="mono">Veja como os membros estão utilizando o conhecimento, as estruturas, as mentorias e as conexões do ecossistema para desenvolver suas próprias operações.</p></div>
+<div class="testis">
+<figure class="testi rv"><div class="testi__v"><span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"></path></svg></span></div><figcaption><b>Depoimento 01</b><p class="mono">Antes: [Desafio enfrentado antes de entrar]</p><p class="mono">Dentro do clube: [Entregável ou experiência utilizada]</p><p class="mono">Depois: [Evolução real e comprovável]</p></figcaption></figure>
+<figure class="testi rv" style="--d:.1s"><div class="testi__v"><span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"></path></svg></span></div><figcaption><b>Depoimento 02</b><p class="mono">Antes: [Desafio enfrentado antes de entrar]</p><p class="mono">Dentro do clube: [Entregável ou experiência utilizada]</p><p class="mono">Depois: [Evolução real e comprovável]</p></figcaption></figure>
+<figure class="testi rv" style="--d:.2s"><div class="testi__v"><span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"></path></svg></span></div><figcaption><b>Depoimento 03</b><p class="mono">Antes: [Desafio enfrentado antes de entrar]</p><p class="mono">Dentro do clube: [Entregável ou experiência utilizada]</p><p class="mono">Depois: [Evolução real e comprovável]</p></figcaption></figure>
+</div>
+<p class="mono" style="margin-top:32px"><strong>Diferentes pontos de partida. Diferentes conquistas. O mesmo clube.</strong></p></div>
+</section>
+<section aria-labelledby="t-acesso" class="s-black sec" id="acesso">
+<div class="wrap access">
+<div>
+<div class="stack-m rv">
+<div class="keyimg"><img alt="" aria-hidden="true" height="703" src="data:image/webp;base64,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AAHianVtYgAAAEFqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmFjdGlvbnMudjIAAAAAGGMyc2i6Xl/iW1S6L/EayIcmRMMmAAABmWNib3KiZ2FjdGlvbnOComZhY3Rpb25rYzJwYS5vcGVuZWRqcGFyYW1ldGVyc6FraW5ncmVkaWVudHOBomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCzjBqBeo8OfWukgpFhz9NkGpuRK2P6YI0PogVK/QALAqRmYWN0aW9ueB1jb20uYW50aHJvcGljLmNsYXVkZS5wcm92aWRlZGpwYXJhbWV0ZXJzoXgfY29tLmFudGhyb3BpYy5vcmlnaW4tY29uZmlkZW5jZWd1bmtub3dua2Rlc2NyaXB0aW9ueGZDbGF1ZGUgcHJvdmlkZWQgdGhpcyBmaWxlIGF0IHRoZSByZXF1ZXN0IG9mIGEgdXNlciBhbmQgbWF5IGhhdmUgY3JlYXRlZCBvciBtb2RpZmllZCB0aGUgZmlsZSBjb250ZW50cy5tc29mdHdhcmVBZ2VudKFkbmFtZWZDbGF1ZGVyYWxsQWN0aW9uc0luY2x1ZGVk9QAAAMhqdW1iAAAAQGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaGFzaC5kYXRhAAAAABhjMnNoIp/xPJBzEkUe9+VJBKfIzAAAAIBjYm9ypWNhbGdmc2hhMjU2Y3BhZEwAAAAAAAAAAAAAAABkaGFzaFggRmUKoPZojY0u2TtrGyqJ1Ift2ciMldcUP9JmlWzL14RkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQZaBBmbGVuZ3RoGRaHAAACPmp1bWIAAAAnanVtZGMyY2wAEQAQgAAAqgA4m3EDYzJwYS5jbGFpbS52MgAAAAIPY2JvcqVjYWxnZnNoYTI1NmlzaWduYXR1cmV4TXNlbGYjanVtYmY9L2MycGEvdXJuOmMycGE6OTdkMDhkZmQtNzNjOS00YTU4LThlN2MtM2I5MzExZjVjYWQzL2MycGEuc2lnbmF0dXJlamluc3RhbmNlSUR4LHhtcDppaWQ6MGZhNmY4OGUtMTFkNi00NWUyLTk4NDAtMzFiNjUyNzg4YTBlcmNyZWF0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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9lhA0BXp9zBqcY3OQU58jNnRQrbVr9j1fK0hxZdfbnMqBtG/S1CqM3SLNljBz8oTs4cD/p0aXRzv0zWWUS5t4o9ukgA=" width="703"/></div>
+<span class="tag">// YOUR ACCESS KEY</span>
+<h2 class="h-l" id="t-acesso">Uma chave. Um ecossistema inteiro.</h2>
+<p class="mono">Ao adquirir sua chave de acesso Hustle Club©, você recebe o login da área de membros e os convites para a comunidade privada no Discord e para o grupo de networking no WhatsApp.</p><p class="mono">Você não está adquirindo apenas um curso.</p><p class="mono">Nem apenas uma mentoria.</p><p class="mono">Nem simplesmente entrando em uma comunidade.</p><p class="mono">Está abrindo as portas de um ecossistema que reúne o conhecimento, as estruturas, as estratégias e as pessoas que podem fazer parte da construção do próximo nível da sua operação.</p></div>
+<ul class="table"><li class="rv"><span>Formação completa em Vendas Globais</span><span>Incluso</span></li><li class="rv"><span>Construção de Ofertas Próprias</span><span>Incluso</span></li><li class="rv"><span>Mineração de Produtos Validados</span><span>Incluso</span></li><li class="rv"><span>Produtos Minerados pelo Ecossistema</span><span>Incluso</span></li><li class="rv"><span>Ofertas Validadas Prontas para Rodar</span><span>Incluso</span></li><li class="rv"><span>Inteligência de Criativos e Referências de Mercado</span><span>Incluso</span></li><li class="rv"><span>Tráfego Pago Avançado — Brasil e EUA</span><span>Incluso</span></li><li class="rv"><span>Copywriting &amp; Direct Response</span><span>Incluso</span></li><li class="rv"><span>Acesso Direto aos Estrategistas do Ecossistema</span><span>Incluso</span></li><li class="rv"><span>12 Mentorias em Grupo ao Vivo com Luiz Brito</span><span>Incluso</span></li><li class="rv"><span>Gravações das Mentorias</span><span>Incluso</span></li><li class="rv"><span>Imersões com Especialistas</span><span>Incluso</span></li><li class="rv"><span>Biblioteca Exclusiva</span><span>Incluso</span></li><li class="rv"><span>Comunidade Privada no Discord — 12 meses</span><span>Incluso</span></li><li class="rv"><span>Networking no WhatsApp — 12 meses</span><span>Incluso</span></li><li class="rv"><span>Sala de Trabalho Conjunto</span><span>Incluso</span></li><li class="rv"><span>Mural de Conquistas</span><span>Incluso</span></li><li class="rv"><span>Privilégio 01 — Estratégia Oculta de Tráfego Direto</span><span>R$ 1.000</span></li><li class="rv"><span>Privilégio 02 — Ofertas Antecipadas com Comissão de Membro</span><span>Incluso</span></li><li class="rv"><span>Privilégio 03 — Programa de Aceleração</span><span>R$ 997</span></li></ul>
+
+
+<div class="stack-m" style="margin-top:32px"><h3 class="h-m">Quanto custa tentar construir tudo sozinho?</h3><p class="mono">Quanto custa passar semanas procurando um produto sem saber se existe demanda para ele?</p><p class="mono">Quanto custa construir uma oferta inteira sem entender o que faz outras ofertas venderem?</p><p class="mono">Quanto custa investir em campanhas sem saber interpretar os números?</p><p class="mono">Quanto custa desenvolver uma estrutura inteira quando você poderia começar com acesso a uma estrutura já construída?</p><p class="mono">E quanto vale ter acesso ao raciocínio das pessoas que já enfrentaram esses desafios?</p><p class="mono">Agora imagine encontrar tudo isso dentro de um único ecossistema.</p><p class="mono">O conhecimento para construir.</p><p class="mono">A estrutura para operar.</p><p class="mono">A inteligência para tomar decisões.</p><p class="mono">E as pessoas certas para continuar evoluindo.</p><p class="mono">Duas vezes por ano, o Hustle Club abre para o público por R$ 2.000.</p><p class="mono">A condição desta página é outra, e ela existe só aqui.</p></div></div>
+<aside aria-label="Preço" class="key rv" style="position:static">
+<div class="key__top">
+<span class="key__logo"><svg aria-hidden="true" viewbox="0 0 161.25 30.000001"><use href="#logo-mark"></use></svg></span>
+<span class="key__plan">Chave anual</span>
+</div>
+
+<p class="mono" style="margin-top:20px"><strong>Sua chave de acesso anual.</strong></p><h4 class="offer-group">INTELLIGENCE</h4><ul><li>Acesso direto aos estrategistas do ecossistema.</li><li>Mentorias ao vivo com Luiz Brito, duas vezes por mês, durante 6 meses.</li><li>Gravações das mentorias.</li><li>Copywriting &amp; Direct Response.</li><li>Imersões com especialistas.</li></ul><h4 class="offer-group">STRUCTURE</h4><ul><li>Mineração de produtos validados.</li><li>Produtos minerados pelo ecossistema.</li><li>Ofertas validadas prontas para rodar.</li><li>Inteligência de criativos e referências de mercado.</li></ul><h4 class="offer-group">PERFORMANCE</h4><ul><li>Formação em Vendas Globais.</li><li>Construção de ofertas próprias.</li><li>Tráfego Pago Avançado.</li><li>Estratégias para vender em reais e em dólar.</li><li>Biblioteca Exclusiva.</li></ul><h4 class="offer-group">NETWORK</h4><ul><li>Comunidade privada no Discord por 12 meses.</li><li>Networking no WhatsApp por 12 meses.</li><li>Sala de Trabalho Conjunto.</li><li>Mural de Conquistas.</li></ul><h4 class="offer-group">MEMBERS ONLY</h4><ul><li>Estratégia Oculta de Tráfego Direto.</li><li>Acesso Antecipado às Ofertas Novas com Comissão de Membro.</li><li>Programa de Aceleração ao superar R$ 50 mil/mês, incluindo mais de R$ 5.000 em descontos em ferramentas.</li></ul><p class="mono" style="margin-top:24px"><strong>12 meses de acesso ao ecossistema.<br/>6 meses de mentorias em grupo ao vivo.</strong></p><p class="key__was">De <s>R$ 2.000</s> por</p>
+<p class="key__now"><span class="key__x">12x de</span><small>R$</small>103,12</p>
+<p class="key__inst">ou R$ 997 à vista por ano</p><p class="mono">Total parcelado: R$ 1.237,44.</p><p class="key__day">Menos de R$ 3 por dia, no pagamento à vista, para ter acesso a todo o ecossistema Hustle Club.</p>
+
+<a class="btn btn--block" data-checkout="" href="https://pay.hub.la/3Vz3XNp5sfIMyo4DXGlp">Quero minha chave de acesso <span aria-hidden="true" class="arr">→</span></a>
+<p class="key__fine">Garantia incondicional de 7 dias · Pagamento seguro pela Hubla</p>
+</aside>
+</div>
+</section>
+<section aria-labelledby="t-gar" class="s-ivory sec">
+<div class="wrap" style="text-align:center">
+<div class="stack-m rv" style="max-width:720px;margin-inline:auto">
+<svg aria-hidden="true" class="seal" viewbox="0 0 120 120">
+<defs><path d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" id="sealPath"></path></defs>
+<circle cx="60" cy="60" fill="none" r="58" stroke="currentColor" stroke-width="0.8"></circle>
+<circle cx="60" cy="60" fill="none" r="53" stroke="currentColor" stroke-width="0.4"></circle>
+<text fill="currentColor" font-size="7.2" letter-spacing="2.4"><textpath href="#sealPath">GARANTIA INCONDICIONAL · 7 DIAS · HUSTLE CLUB · </textpath></text>
+<circle cx="60" cy="60" fill="none" r="30" stroke="currentColor" stroke-width="0.6"></circle>
+<text fill="currentColor" font-size="22" font-weight="700" style="font-family:var(--display);letter-spacing:-1px" text-anchor="middle" x="60" y="65">7</text><text fill="currentColor" font-size="5.4" letter-spacing="1.6" text-anchor="middle" x="60" y="76">DIAS</text>
+</svg>
+<h2 class="h-l" id="t-gar">Conheça o clube por dentro.</h2>
+<p class="mono">Você tem sete dias para descobrir o que existe do outro lado da porta.</p><p class="mono">Acesse os conteúdos, conheça a comunidade, explore as estruturas disponíveis e descubra como o ecossistema funciona.</p><p class="mono">Se, dentro dos primeiros sete dias, você entender que o Hustle Club não é o ambiente certo para você, basta solicitar o reembolso.</p><p class="mono">Devolveremos integralmente o valor pago.</p><p class="mono">Sem perguntas.</p><p class="mono">Sem burocracia.</p><p class="mono"><strong>Conheça o clube antes de decidir se quer permanecer nele.</strong></p></div>
+</div>
+</section>
+<section aria-labelledby="t-faq" class="s-ivory alt sec" id="faq">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// BEFORE YOU JOIN</span>
+<h2 class="h-l" id="t-faq">Antes de entrar.</h2>
+</div>
+<div class="faq"><details class="rv"><summary>Preciso ter experiência no mercado digital?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Não. O Hustle Club foi criado para pessoas em diferentes estágios do mercado.</p><p class="mono">Desde quem está buscando a primeira venda até quem já possui uma operação rodando e deseja acessar novas estratégias, oportunidades e conexões.</p></div></details><details class="rv"><summary>Vou aprender a vender em dólar?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Sim. Você terá acesso à Formação em Vendas Globais, aprendendo desde a identificação de produtos validados e a construção de ofertas próprias até estratégias de aquisição de clientes no mercado internacional.</p></div></details><details class="rv"><summary>Preciso criar uma oferta do zero?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Não necessariamente.</p><p class="mono">Além de aprender a construir suas próprias ofertas, você terá acesso a estruturas validadas disponibilizadas pelo nosso ecossistema.</p><p class="mono">Você pode aproveitar uma oferta pronta enquanto desenvolve a capacidade de construir as suas próprias.</p></div></details><details class="rv"><summary>Vou receber produtos validados?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Sim. Nossa equipe realiza um trabalho de inteligência competitiva para identificar produtos e ofertas que já demonstraram demanda no mercado.</p><p class="mono">Os membros recebem acesso às oportunidades identificadas e também aprendem a realizar suas próprias análises.</p></div></details><details class="rv"><summary>Qual a diferença entre produtos minerados e ofertas prontas?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Os produtos minerados são oportunidades identificadas no mercado, que servem como referência para construir novas ofertas.</p><p class="mono">As ofertas prontas são estruturas desenvolvidas e disponibilizadas para operação, conforme as condições de cada oferta.</p><p class="mono">Você tem acesso aos dois caminhos.</p></div></details><details class="rv"><summary>O clube ensina apenas a vender nos Estados Unidos?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Não. Você terá acesso a estratégias de tráfego e construção de operações tanto para o mercado brasileiro quanto para o internacional.</p><p class="mono">Você pode desenvolver operações em reais ou em dólar.</p></div></details><details class="rv"><summary>Terei acesso direto aos estrategistas?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Sim. Os estrategistas do ecossistema fazem parte da comunidade, onde você pode compartilhar dúvidas, discutir estratégias e desenvolver novas perspectivas sobre os desafios da sua operação.</p></div></details><details class="rv"><summary>Quanto tempo dura a mentoria em grupo?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">6 meses, com dois encontros ao vivo por mês e duas horas de duração por encontro.</p><p class="mono">São 12 encontros previstos, totalizando 24 horas de mentoria em grupo.</p></div></details><details class="rv"><summary>E se eu perder uma mentoria ao vivo?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Todas as mentorias ficam gravadas na área de membros e podem ser acessadas durante seu período de acesso.</p></div></details><details class="rv"><summary>Por quanto tempo vale minha chave de acesso?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">A chave é anual: 12 meses de acesso à área de membros, à comunidade privada no Discord e ao grupo de networking no WhatsApp.</p><p class="mono">As mentorias em grupo ao vivo acontecem durante 6 meses.</p></div></details><details class="rv"><summary>Já possuo uma operação. O clube também é para mim?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Sim.</p><p class="mono">Além da formação para quem está começando, o clube disponibiliza estratégias avançadas de tráfego, copywriting, ofertas validadas, oportunidades internacionais, acesso aos estrategistas e networking.</p><p class="mono">O próximo nível de quem já está no mercado pode estar em uma nova estratégia, uma nova oferta, um novo mercado ou uma nova conexão.</p></div></details><details class="rv"><summary>O Hustle Club é um mastermind presencial?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Não. O clube funciona online, todos os dias.</p><p class="mono">As mentorias acontecem ao vivo pela internet, a comunidade funciona no Discord e o networking acontece no WhatsApp.</p><p class="mono">Encontros presenciais podem acontecer, mas não são o centro da experiência.</p></div></details><details class="rv"><summary>Como funcionam as ofertas antecipadas?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Quando nossa equipe desenvolve uma nova oferta, os membros do Hustle Club recebem acesso antes da abertura para os demais afiliados, com as condições de comissão disponibilizadas ao clube.</p></div></details><details class="rv"><summary>Quando recebo o Programa de Aceleração?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">O programa é desbloqueado quando sua operação ultrapassar R$ 50 mil por mês de faturamento.</p></div></details><details class="rv"><summary>Preciso investir em tráfego pago?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Caso escolha operar através de tráfego pago, sim.</p><p class="mono">A chave de acesso inclui os conteúdos, estruturas, mentorias e demais benefícios descritos nesta página.</p><p class="mono">Os investimentos em mídia e outras despesas da sua operação são de responsabilidade do membro.</p></div></details><details class="rv"><summary>As ofertas validadas garantem que vou vender?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Não. A validação anterior indica que um produto ou oferta apresentou demanda ou resultados em determinadas condições.</p><p class="mono">O desempenho da sua operação depende de execução, investimento, estratégias, criativos e condições de mercado.</p></div></details><details class="rv"><summary>Como funciona a garantia?<i aria-hidden="true"></i></summary><div class="faq-answer"><p class="mono">Você tem sete dias para conhecer o Hustle Club.</p><p class="mono">Caso entenda que o clube não é para você, basta solicitar o reembolso dentro desse período.</p></div></details></div>
+</div>
+</section>
+<section aria-labelledby="t-final" class="s-black sec">
+<div class="wrap">
+<div class="stack-m rv">
+<span class="tag">// THE DOOR IS OPEN</span>
+<h2 class="h-xl" id="t-final">O próximo nível da sua operação pode começar com as pessoas às quais você tem acesso.</h2>
+<p class="mono">Você tem dois caminhos.</p></div>
+<div class="paths">
+<div class="rv"><span class="n">Caminho 01</span><h3 class="h-m">Seguir por conta própria.</h3><p class="mono">Continuar procurando produtos.</p><p class="mono">Construindo cada estrutura.</p><p class="mono">Testando novas estratégias.</p><p class="mono">Interpretando seus números.</p><p class="mono">E resolvendo cada novo desafio com o conhecimento e os recursos aos quais você tem acesso hoje.</p></div>
+<div class="good rv" style="--d:.1s"><span class="n">Caminho 02</span><h3 class="h-m">Puxar uma cadeira no clube.</h3><p class="mono">Ter acesso à inteligência das pessoas que vivem esse mercado.</p><p class="mono">Às estruturas e ofertas que já foram validadas.</p><p class="mono">Às estratégias necessárias para construir suas próprias operações.</p><p class="mono">Às oportunidades identificadas pelo nosso ecossistema.</p><p class="mono">E às conexões com pessoas que também estão construindo o próximo nível.</p></div>
+</div>
+
+<div class="stack-s" style="margin-top:32px"><p class="mono">Seja para conquistar sua primeira venda ou continuar crescendo depois de já ter construído uma grande operação.</p><p class="mono">Você não precisa saber tudo antes de começar.</p><p class="mono">Não precisa construir tudo antes de operar.</p><p class="mono">E não precisa fazer tudo sozinho para construir algo seu.</p><p class="mono"><strong>A porta está aberta. A chave pode ser sua.</strong></p></div><div class="btn-row rv" style="margin-top:28px">
+<a class="btn" data-checkout="" href="https://pay.hub.la/3Vz3XNp5sfIMyo4DXGlp">Quero minha chave de acesso <span aria-hidden="true" class="arr">→</span></a>
+<span class="micro">Chave anual · 12x de R$ 103,12 ou R$ 997 à vista</span>
+</div><p class="mono" style="margin-top:20px">HUSTLE CLUB© · Hustle together. Never alone.</p></div>
+</section>
+</main>
+<footer class="foot s-black">
+<div class="wrap">
+<div class="foot__top">
+<a aria-label="Hustle Club, voltar ao topo" class="logo" href="#topo"><svg aria-hidden="true" viewbox="0 0 161.25 30.000001"><use href="#logo-mark"></use></svg></a>
+<nav aria-label="Rodapé" class="foot__nav">
+<a href="#clube">O clube</a><a href="#por-dentro">Por dentro</a><a href="#mentor">Mentor</a><a href="#acesso">Acesso</a><a href="#faq">Dúvidas</a>
+</nav>
+</div>
+<p class="foot__disc">Os resultados apresentados são exemplos e não representam promessa ou garantia de resultados futuros. O desempenho de cada operação depende de execução, esforço, investimento, condições de mercado e fatores individuais. Esta página não possui vínculo com Meta, Facebook, Instagram, Google ou qualquer plataforma mencionada. CNPJ 48.978.195/0001-75 · Suporte: [E-mail]</p>
+<div class="foot__bot"><span>© <span id="year">2026</span> AXR Negócios Digitais LTDA</span><span><a href="#">Privacidade</a> · <a href="#">Termos</a></span></div>
+</div>
+</footer>
+<div aria-hidden="true" class="mcta" id="mcta">
+<p class="mcta__p">12x de R$ 103,12<small>ou R$ 997 à vista · chave anual</small></p>
+<a class="btn" data-checkout="" href="https://pay.hub.la/3Vz3XNp5sfIMyo4DXGlp" tabindex="-1">Fazer parte</a>
+</div>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav = document.getElementById('nav'), prog = document.getElementById('progress'), mcta = document.getElementById('mcta');
+  var hero = document.getElementById('topo'), offer = document.getElementById('acesso');
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var fillEl = document.querySelector('[data-fill]'), words = [];
+  if (fillEl) {
+    var out = [];
+    fillEl.childNodes.forEach(function(n){
+      var hi = n.nodeType === 1 && n.hasAttribute('data-hi');
+      n.textContent.split(/(\s+)/).forEach(function(t){
+        if (!t) return;
+        if (/^\s+$/.test(t)) { out.push(document.createTextNode(t)); return; }
+        var s = document.createElement('span'); s.className = 'w' + (hi ? ' hi' : ''); s.textContent = t; out.push(s); words.push(s);
+      });
+    });
+    fillEl.textContent = ''; out.forEach(function(n){ fillEl.appendChild(n); });
+    if (reduce) words.forEach(function(w){ w.classList.add('on'); });
+  }
+
+
+  [].slice.call(document.querySelectorAll('.vhs')).forEach(function(f){
+    var tc=(f.getAttribute('data-tc')||'00:00:00').split(':').map(Number);
+    var n=document.createElement('div');n.className='vhs__noise';
+    var t=document.createElement('div');t.className='vhs__track';
+    var b=document.createElement('div');b.className='vhs__br';
+    var h=document.createElement('div');h.className='vhs__hud';h.setAttribute('aria-hidden','true');
+    h.innerHTML='<span class="rec"><i></i>REC</span><span class="sp">SP ▶</span><span class="tc"></span>';
+    f.appendChild(n);f.appendChild(t);f.appendChild(b);f.appendChild(h);
+    var out=h.querySelector('.tc'),s=tc[0]*3600+tc[1]*60+tc[2],fr=0;
+    function p(x){return (x<10?'0':'')+x;}
+    function draw(){out.textContent=p(Math.floor(s/3600))+':'+p(Math.floor(s/60)%60)+':'+p(s%60)+':'+p(fr);}
+    draw();
+    if(!reduce){setInterval(function(){fr=(fr+3)%30;if(fr<3)s++;draw();},100);}
+  });
+  var rvs = [].slice.call(document.querySelectorAll('.rv'));
+  if (!reduce && 'IntersectionObserver' in window) {
+    var vh = window.innerHeight;
+    rvs.forEach(function(el){ if (el.getBoundingClientRect().top > vh * 0.92 && el.classList.contains('rv')) el.classList.add('pre'); });
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in','is-in'); e.target.classList.remove('pre'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    rvs.forEach(function(el){ io.observe(el); });
+  } else { rvs.forEach(function(el){ el.classList.add('in','is-in'); }); }
+
+  function onScroll(){
+    var y = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
+    nav.classList.toggle('is-solid', y > 40);
+    if (words.length && !reduce) {
+      var r = fillEl.getBoundingClientRect(), vh = window.innerHeight;
+      var p = Math.max(0, Math.min(1, (vh * 0.85 - r.top) / (r.height + vh * 0.35)));
+      var n = Math.round(p * words.length);
+      for (var i = 0; i < words.length; i++) words[i].classList.toggle('on', i < n);
+    }
+    var hr = hero.getBoundingClientRect(), or = offer.getBoundingClientRect();
+    var show = hr.bottom < 0 && !(or.top < window.innerHeight && or.bottom > 0);
+    mcta.classList.toggle('show', show);
+    mcta.setAttribute('aria-hidden', show ? 'false' : 'true');
+    mcta.querySelector('a').tabIndex = show ? 0 : -1;
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+})();
+</script>
+<script>
+(function(){
+  var q = location.search;
+  document.querySelectorAll('a[data-checkout]').forEach(function(a){
+    if (q) { try { var u = new URL(a.href); new URLSearchParams(q).forEach(function(v,k){ if(!u.searchParams.has(k)) u.searchParams.set(k,v); }); a.href = u.toString(); } catch(e){} }
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+})();
+</script>
+<style id="typography-v3">
+/* Refined responsive type hierarchy */
+.h-xl{font-size:clamp(2rem,4.8vw,4.25rem);line-height:1.04;letter-spacing:-.035em;text-wrap:balance;}
+.hero .h-xl{max-width:24ch;}
+.h-l{font-size:clamp(1.75rem,3.5vw,3.1rem);line-height:1.08;letter-spacing:-.028em;}
+.h-m{font-size:clamp(1.2rem,1.85vw,1.6rem);line-height:1.15;}
+.h-s{font-size:1.08rem;line-height:1.2;}
+.statement p{font-size:clamp(1.85rem,3.6vw,3.25rem);line-height:1.1;max-width:24ch;}
+.manifesto .h-xl{font-size:clamp(2rem,4.4vw,3.8rem);line-height:1.06;}
+.key__now{font-size:clamp(2.9rem,5vw,4.5rem);line-height:1;}
+.key__x{font-size:1.15rem;}
+.mono{font-size:15px;line-height:1.7;}
+@media(max-width:600px){.h-xl{font-size:clamp(1.85rem,7.2vw,2.5rem);}.h-l{font-size:clamp(1.65rem,6vw,2.15rem);}.manifesto .h-xl{font-size:clamp(1.85rem,7vw,2.5rem);}.statement p{font-size:clamp(1.75rem,6.5vw,2.25rem);}.mono{font-size:14px;}.hero .h-xl{max-width:none;}}
+</style>
+</body></html>
