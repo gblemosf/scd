@@ -184,6 +184,10 @@ const creativeFiles = {
   "AD052": {
     "name": "AD_052_CAP_EST_STORIES_6k-na-poupanca",
     "url": "https://drive.google.com/file/d/1svdYu0b49XpdtsXedNAcR4otCq0QckL3/view?usp=drive_link"
+  },
+  "AD145": {
+    "name": "ad116-ugc · arquivo no Drive cadastrado como AD734",
+    "url": "https://drive.google.com/file/d/1ZyWk-uYlCLPoZKuU0yukdZc4tBrYNrQJ/view?usp=drive_link"
   }
 };
 const preview = document.querySelector('#creative-preview');
@@ -195,7 +199,8 @@ const driveLink = preview.querySelector('.creative-drive-link');
 
 for (const trigger of document.querySelectorAll('.creative-trigger')) {
   trigger.addEventListener('click', () => {
-    const creative = creativeFiles[trigger.dataset.creative];
+    const key = trigger.dataset.creative === 'AD182-COPIA' ? 'AD182' : trigger.dataset.creative;
+    const creative = creativeFiles[key];
     previewTitle.textContent = trigger.textContent;
     previewMedia.hidden = !creative;
 
@@ -210,9 +215,7 @@ for (const trigger of document.querySelectorAll('.creative-trigger')) {
     } else {
       previewFrame.removeAttribute('src');
       driveLink.removeAttribute('href');
-      previewDescription.textContent = trigger.dataset.creative === 'AD182-COPIA'
-        ? 'O link da versão CÓPIA está pendente na planilha de criativos.'
-        : 'O link deste arquivo está pendente na planilha de criativos.';
+      previewDescription.textContent = 'O link deste arquivo está pendente na planilha de criativos.';
     }
 
     preview.showModal();
