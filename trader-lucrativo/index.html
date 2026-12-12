@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07100b">
+  <title>Trader Lucrativo | Criativos</title>
+  <style>
+    :root{color-scheme:dark;--bg:#070b09;--panel:#0d1510;--panel-2:#111b15;--line:#213327;--muted:#8b9a8e;--text:#edf7ee;--green:#36ff61;--green-2:#11d647;--red:#ff625f;--amber:#ffca57;--blue:#a8e8bb;--shadow:0 24px 70px #0009}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 10% -12%,#12351e 0,transparent 38%),radial-gradient(ellipse at 92% 20%,#102719 0,transparent 24%),var(--bg);color:var(--text);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+    button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1550px;margin:0 auto;padding:28px clamp(16px,3vw,42px) 54px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:13px;min-width:0}.brand-mark{width:47px;height:47px;display:grid;place-items:center;border:1px solid #2cff60;border-radius:15px;background:linear-gradient(145deg,#11271a,#08100b);box-shadow:0 0 22px #35ff6122,inset 0 0 14px #35ff6110;color:var(--green);flex:none}.brand-mark svg{width:27px;height:27px}.brand-copy{line-height:1}.brand-name{font-size:17px;font-weight:950;letter-spacing:-.06em;text-transform:uppercase}.brand-name span{color:var(--green)}.brand-sub{margin-top:5px;color:#8e9f91;font-size:8px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.source-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);padding:8px 12px;border-radius:999px;color:#a8b6aa;font-size:11px;white-space:nowrap}.source-dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}
+    .hero{position:relative;overflow:hidden;border:1px solid #1d3a25;background:linear-gradient(105deg,#101d14 0%,#0a100c 72%);border-radius:24px;padding:28px clamp(20px,3vw,40px);box-shadow:var(--shadow);margin-bottom:20px}.hero:after{content:"";position:absolute;inset:-100px -60px auto auto;width:360px;height:280px;background:radial-gradient(circle,#1eff5320,transparent 67%);pointer-events:none}.eyebrow{display:flex;align-items:center;gap:8px;color:var(--green);font-size:10px;font-weight:850;letter-spacing:.17em;text-transform:uppercase}.hero h1{font-size:clamp(25px,4vw,43px);line-height:1.02;letter-spacing:-.055em;margin:12px 0 10px;max-width:700px}.hero h1 span{color:var(--green)}.hero p{margin:0;color:#9cac9f;font-size:13px;max-width:630px}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}.stat{min-width:128px;padding:12px 15px;background:#07100bcc;border:1px solid #203729;border-radius:14px}.stat b{display:block;font-size:20px;letter-spacing:-.04em}.stat span{font-size:10px;color:#91a194;font-weight:700;text-transform:uppercase;letter-spacing:.1em}.stat.green b{color:var(--green)}.stat.amber b{color:var(--amber)}.stat.red b{color:var(--red)}
+    .workbench{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}.table-card,.preview-card{border:1px solid var(--line);border-radius:20px;background:linear-gradient(160deg,#101812,#0a100c);box-shadow:var(--shadow)}.table-card{overflow:hidden;min-width:0}.table-head{padding:18px 20px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.table-heading{display:flex;align-items:center;gap:11px}.table-heading h2{font-size:16px;margin:0;letter-spacing:-.03em}.count-pill{font-size:10px;border:1px solid #2c4732;background:#132318;color:var(--green);padding:4px 8px;border-radius:999px;font-weight:800}.controls{display:flex;gap:8px;flex-wrap:wrap}.search-wrap{position:relative}.search-wrap svg{position:absolute;width:15px;left:12px;top:50%;transform:translateY(-50%);color:#7f9384}.search,.filter{height:36px;border:1px solid #263a2c;background:#0a110c;color:var(--text);border-radius:10px;outline:0}.search{width:min(290px,55vw);padding:0 12px 0 35px}.filter{padding:0 30px 0 11px}.search:focus,.filter:focus,select.status-select:focus{border-color:var(--green);box-shadow:0 0 0 3px #36ff611c}.table-scroll{max-height:calc(100vh - 270px);min-height:390px;overflow:auto;scrollbar-color:#31563a #0b110d;scrollbar-width:thin}table{width:100%;border-collapse:separate;border-spacing:0;min-width:610px}thead th{position:sticky;top:0;z-index:2;background:#101812;color:#819287;text-transform:uppercase;letter-spacing:.1em;font-size:9px;text-align:left;padding:12px 15px;border-bottom:1px solid #233429}tbody td{border-bottom:1px solid #1a281e;padding:10px 15px;vertical-align:middle}tbody tr{transition:background .16s}tbody tr:hover{background:#122018}tbody tr.active{background:linear-gradient(90deg,#10251a,#0e1711)}tbody tr.active td:first-child{box-shadow:inset 3px 0 var(--green)}.creative-link{display:flex;align-items:center;gap:10px;border:0;background:none;color:#e8f4e9;text-align:left;padding:0;font-weight:750;font-size:12px;letter-spacing:-.01em;max-width:100%}.creative-link:hover{color:var(--green)}.play-icon{display:grid;place-items:center;width:28px;height:28px;flex:none;border:1px solid #2d4834;border-radius:9px;color:var(--green);background:#102017}.creative-name{overflow-wrap:anywhere}.date{color:#93a196;font-size:11px;white-space:nowrap}.status-select{width:100%;max-width:190px;min-width:158px;appearance:none;border:1px solid #2a3d30;border-radius:999px;padding:7px 28px 7px 11px;color:var(--text);background-color:#111b15;font-weight:750;font-size:10px;outline:0;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2399b5a0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center}.status-select[data-status="Publicado ⬆️"]{border-color:#235a31;background-color:#102417;color:#68ff84}.status-select[data-status="Erro ❌"]{border-color:#633230;background-color:#241312;color:#ff817a}.status-select[data-status="Validado 👍🏼"]{border-color:#344e70;background-color:#121d2b;color:#a8d0ff}.status-select[data-status="Em edição ⌛️"]{border-color:#5b4824;background-color:#211b0e;color:#ffd779}.status-select[data-status="Pronto para uso ✅"]{border-color:#374937;background-color:#172017;color:#d4ebcd}.table-foot{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 18px;color:#7f9083;font-size:10px;border-top:1px solid var(--line)}.reset-btn{background:none;border:0;color:#91a697;text-decoration:underline;text-underline-offset:3px;padding:4px}.reset-btn:hover{color:var(--green)}
+    .preview-sticky{position:sticky;top:22px}.preview-card{overflow:hidden;padding:15px}.preview-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.preview-title h2{font-size:14px;margin:0}.live{font-size:9px;color:var(--green);text-transform:uppercase;letter-spacing:.14em;font-weight:900;display:flex;align-items:center;gap:6px}.live:before{content:"";width:6px;height:6px;background:var(--green);border-radius:50%;box-shadow:0 0 9px var(--green)}.reel-frame{position:relative;width:100%;aspect-ratio:9/16;max-height:min(57vh,590px);min-height:330px;overflow:hidden;background:radial-gradient(ellipse at center,#15251a,#070b08 72%);border:1px solid #29412f;border-radius:17px}.reel-frame iframe{width:100%;height:100%;border:0;display:block}.empty-preview{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;color:#93a397}.empty-preview .mini-logo{width:48px;height:48px;border:1px solid #355a3e;border-radius:15px;display:grid;place-items:center;color:var(--green);margin-bottom:14px;background:#0d1910}.empty-preview strong{color:#e9f5eb;font-size:12px}.empty-preview span{font-size:10px;margin-top:6px}.selected-name{font-size:11px;font-weight:800;line-height:1.4;margin:13px 1px 10px;overflow-wrap:anywhere}.preview-meta{display:flex;justify-content:space-between;align-items:center;color:#90a093;font-size:10px;gap:8px;margin-bottom:12px}.preview-status{color:#d1e0d1}.drive-button{width:100%;display:flex;justify-content:center;align-items:center;gap:9px;border:1px solid #2d7d41;background:linear-gradient(100deg,#16bb42,#2aea59);color:#051409;font-size:12px;font-weight:900;text-decoration:none;padding:12px;border-radius:11px;transition:transform .15s,box-shadow .15s}.drive-button:hover{transform:translateY(-1px);box-shadow:0 8px 26px #30ff5b2b}.drive-button.disabled{opacity:.42;pointer-events:none}.disclaimer{font-size:9px;color:#748478;text-align:center;margin:10px 0 1px}.no-results{padding:50px 20px;text-align:center;color:#87958a}footer{display:flex;justify-content:space-between;gap:15px;margin-top:20px;color:#66766b;font-size:10px}footer a{color:#8da393;text-decoration:none}footer a:hover{color:var(--green)}
+    @media(max-width:1050px){.workbench{grid-template-columns:minmax(0,1fr) 300px;gap:14px}.preview-card{padding:12px}.status-select{min-width:145px}}
+    @media(max-width:800px){.shell{padding:16px 12px 32px}.topbar{margin-bottom:15px}.source-tag{font-size:0;padding:10px}.source-tag .source-label{display:none}.hero{border-radius:18px;padding:22px 18px;margin-bottom:14px}.hero p{font-size:12px}.stat{min-width:calc(50% - 6px);flex:1;padding:10px 12px}.stat b{font-size:18px}.workbench{grid-template-columns:1fr}.preview-sticky{position:sticky;top:8px;z-index:5;grid-row:1}.preview-card{display:grid;grid-template-columns:minmax(120px,38%) 1fr;gap:12px;align-items:center;padding:10px;background:#0d1510f2;backdrop-filter:blur(14px)}.preview-title{grid-column:1/-1;margin:0}.reel-frame{grid-column:1;grid-row:2/span 4;min-height:0;max-height:32vh;border-radius:12px}.selected-name{margin:0;align-self:end}.preview-meta{margin:0;display:block}.drive-button{align-self:start;padding:10px 7px;font-size:10px}.disclaimer{grid-column:2;margin:0;text-align:left}.table-card{grid-row:2}.table-head{padding:14px}.table-scroll{max-height:68vh;min-height:320px}.table-foot{align-items:flex-start}.date-col{display:none}thead .date-col{display:none}tbody .date-col{display:none}footer{flex-direction:column}}
+    @media(max-width:480px){.brand-mark{width:40px;height:40px;border-radius:13px}.brand-name{font-size:14px}.brand-sub{font-size:7px}.hero h1{font-size:28px}.preview-card{grid-template-columns:108px 1fr;gap:9px}.reel-frame{max-height:245px}.selected-name{font-size:10px}.preview-meta{font-size:9px}.drive-button{font-size:9px}.search{width:100%}.controls{width:100%}.search-wrap{flex:1}.filter{width:100%;max-width:185px}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand" aria-label="Trader Lucrativo, Método Hermann Greb">
+        <div class="brand-mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3c4.8 3.2 7.4 8.6 7.4 14.5l-7.4 8-7.4-8C8.6 11.6 11.2 6.2 16 3Z" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="14" r="2.3" stroke="currentColor" stroke-width="1.6"/><path d="m11.1 18.5-4 1.7 1.5 3.1 4.5-2.2M20.9 18.5l4 1.7-1.5 3.1-4.5-2.2M14 27.5l2 2 2-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="brand-copy"><div class="brand-name">Trader <span>Lucrativo</span></div><div class="brand-sub">Método Hermann Greb</div></div>
+      </div>
+      <div class="source-tag" id="sync-tag"><span class="source-dot"></span><span class="source-label" id="sync-state">Conectando à planilha</span></div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span>✦</span> Central de criativos</div>
+      <h1>Seus anúncios, <span>em um só lugar.</span></h1>
+      <p>Consulte os criativos, atualize o status e abra a prévia vertical sem perder a lista de vista.</p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <main class="workbench">
+      <section class="table-card" aria-label="Tabela de criativos">
+        <div class="table-head">
+          <div class="table-heading"><h2>Criativos</h2><span class="count-pill" id="visible-count">48 itens</span></div>
+          <div class="controls">
+            <label class="search-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search" class="search" type="search" placeholder="Buscar anúncio..." autocomplete="off" aria-label="Buscar anúncio"></label>
+            <select id="filter" class="filter" aria-label="Filtrar por status"><option value="">Todos os status</option></select>
+          </div>
+        </div>
+        <div class="table-scroll"><table><thead><tr><th>Anúncio</th><th class="date-col">Entrega</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+        <div class="table-foot"><span>Selecione o nome do anúncio para ver a prévia.</span><button class="reset-btn" id="reset" type="button">Restaurar status da planilha</button></div>
+      </section>
+
+      <aside class="preview-sticky" aria-label="Prévia fixa do criativo">
+        <section class="preview-card">
+          <div class="preview-title"><h2>Prévia do criativo</h2><span class="live">Reels 9:16</span></div>
+          <div class="reel-frame" id="reel-frame">
+            <div class="empty-preview" id="empty-preview"><div class="mini-logo">▶</div><strong>Escolha um criativo</strong><span>A prévia vertical aparece aqui.</span></div>
+          </div>
+          <div class="selected-name" id="selected-name">Nenhum criativo selecionado</div>
+          <div class="preview-meta"><span id="selected-date">Selecione um item da tabela</span><span id="selected-status" class="preview-status"></span></div>
+          <a id="drive-link" class="drive-button disabled" href="#" target="_blank" rel="noopener">↗ Abrir no Google Drive</a>
+          <p class="disclaimer">A prévia depende da permissão de acesso ao arquivo no Drive.</p>
+        </section>
+      </aside>
+    </main>
+    <footer><span>Trader Lucrativo · Método Hermann Greb</span><a href="https://docs.google.com/spreadsheets/d/1OhwoJq3VhgiiBNG9WA_bnc_5CUZ7Mwviq21LLYhc0fg/edit" target="_blank" rel="noopener">Abrir planilha de origem ↗</a></footer>
+  </div>
+
+  <script>
+    const SHEET_URL = "https://docs.google.com/spreadsheets/d/1OhwoJq3VhgiiBNG9WA_bnc_5CUZ7Mwviq21LLYhc0fg/edit";
+    const LIVE_URL = "https://docs.google.com/spreadsheets/d/1OhwoJq3VhgiiBNG9WA_bnc_5CUZ7Mwviq21LLYhc0fg/gviz/tq?gid=311145546&range=H%3AK&headers=0&tqx=out%3Ajson";
+    const STATUSES = ["Validado 👍🏼","Erro ❌","Em edição ⌛️","Pronto para uso ✅","Publicado ⬆️"];
+    const INITIAL = [
+      ["AD_011_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1R1Sq8_pJIoZ1QVWivJcTjohO_q4211dT/view"],
+      ["AD_012_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1jpooJxuFvjNNZHZlORKqIfd07OZL-Uzu/view"],
+      ["AD_013_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1Qt8YfDmtCJSRN43mevqsba8AKdbQ3VAV/view"],
+      ["AD_014_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/11BHZ705gVJV1igfPD4wcOtxtiF93zc7O/view"],
+      ["AD_015_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1sohsc08eBjhYD260auHqxsRalKNV6bid/view"],
+      ["AD_016_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/17Pl11dnrOQNYTrBQ2kjgYZF-1cn5A7c9/view"],
+      ["AD_017_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1HJYQv4QxSAyoa49KQ-DHFfgXAUErgpdW/view"],
+      ["AD_018_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1568cb6ZAAtK7XssM1nQJfKIR7vhbRgp-/view"],
+      ["AD_019_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/162AwkzmGzqbiqyaOvrEVvD11qM1TQmW4/view"],
+      ["AD_020_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1Q-EJDRZTogbXmSHeiKY19NFP42pcUF6T/view"],
+      ["AD_021_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1cFWDnQyqJuL4uDQI-4IqFIxXmGDiOmKO/view"],
+      ["AD_022_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/14XzyhbxVtSKp_mEREkmRgWdxXAbGQJ91/view"],
+      ["AD_023_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1C-dRXJ8mvV68VgFYHx5T2Q6kCC9myeR2/view"],
+      ["AD_024_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1lqNnDgXHreJgRvlpuPiZxt_3DvBcp8-s/view"],
+      ["AD_025_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1vjmvABI2iUyp7vkKM2Ll_McTBzHT1lDC/view"],
+      ["AD_026_trader_Lucrativo","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1LKQqhOXKueDSt-K0ZvLuuRnocFgsHEdO/view"],
+      ["AD_056_trader_Lucrativo_[V1_2026-12-08_coisa-de-rico_v3]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1u0sPreh7mn8VDQyC2T1x1Z1gRuVRRBGJ/view"],
+      ["AD_027_trader_Lucrativo_[V2_2026-12-08_os-dois-numeros_v2]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1rvPqaCEvFvvCD-EasN5-9beJMz_oailh/view"],
+      ["AD_028_trader_Lucrativo_[V3_2026-12-08_do-grito-ao-celular_v2]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1tMJnTvYQNoZw1aPm9F5sNnn2LiaTuM7c/view"],
+      ["AD_029_trader_Lucrativo_[V4_2026-12-08_a-moeda-do-planeta_v2]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1bY6Xt03qMlWSO1FR7xLypuTGC0vbkn13/view"],
+      ["AD_030_trader_Lucrativo_[G2_2026-12-05_mesmo-pregao-dois-graficos_v4]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1SNUMwBrVpBt__OeSGQUCbPdURA82ySEH/view"],
+      ["AD_031_trader_Lucrativo_[V5_2026-12-08_tres-mitos_v2]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1aeNL9HasAu8lGvNO6csXrhhhTf-UR59R/view"],
+      ["AD_032_trader_Lucrativo_[G3_2026-12-05_proximo-candle_v3]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1KkzYT-vY-xkkdxgbaLtCmwStFXjm4nK_/view"],
+      ["AD_033_trader_Lucrativo_[G4_2026-12-05_pegada-grandes-players_v3]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/17hnY3UHZunf9EDjVWaHdM0ExeeyBvDjc/view"],
+      ["AD_034_trader_Lucrativo_[G5_2026-12-05_grafico-que-eu-trouxe_v4]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1iS95OpBOyKmkCR3F2O0wNZaJyBIVZa21/view"],
+      ["AD_035_trader_Lucrativo_[2026-12-07_a1-simulador-ou-conta-real_v3]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1YOzXD0hsYAE38qFmfSzvD8aAUrM776jF/view"],
+      ["AD_036_trader_Lucrativo_[2026-12-07_a3-curriculo-lado-a-lado_v3]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1eOuAABYCMahhEwgRkjlNn1QmxF2E-t59/view"],
+      ["AD_037_trader_Lucrativo_[2026-12-07_a4-piloto-de-simulador_v3]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1kQBHFRhkNx5SfytysOjcWL24smK3UNAD/view"],
+      ["AD_038_trader_Lucrativo_[2026-12-08_a2-ranking-anbima-santander_v1]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1fDDoIA9fxF9ajgj7NRMWZ_Mt0TkHaOY4/view"],
+      ["AD_057_trader_Lucrativo_[2026-12-08_a5-dois-caminhos_v1]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1t0OqYMZlrLw59YBXB-Bg0rlysIhE4VMZ/view"],
+      ["AD_039_trader_Lucrativo_hw1-cai-ou-sobe_v2","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/12V7u1fEVx2ikDzUziYUDRWJG7HNr0y1z/view"],
+      ["AD_040_trader_Lucrativo_hw2-touro-contra-urso_v5","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1GPY7ALY147fH9rEBbbokKq2gulzCScky/view"],
+      ["AD_041_trader_Lucrativo_hw3-cabo-de-guerra_v2","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1lwuyE9SoWvIs7H7a2ddlUdRW-XMlYvG2/view"],
+      ["AD_042_trader_Lucrativo__hw4-quem-caca-quem_v1","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1mlmWh7Lk9VQXAeiU-DihkYAntvKehYk8/view"],
+      ["AD_043_trader_Lucrativo__hw5-plantao-do-dolar_v1","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/17NFSfK7Fm-b3v-c1UYUWA9tFVrLIc-_C/view"],
+      ["AD_044_trader_Lucrativo_hw6-braco-de-ferro_v2","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1yOL41beFbKoXMNgVNpA43kmzTyjpdnRC/view"],
+      ["AD_045_trader_Lucrativo_7789","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1KJQM6xh9gxu3spgd2gqigpP_rZGfLvcT/view"],
+      ["AD_046_trader_Lucrativo_7790","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1XiJE_RIgyEVPqw5_vKuBOlBViVlPoTmT/view"],
+      ["AD_047_trader_Lucrativo_7791","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1oneiH3FmQRAeux9OqMy97_eFL7J9CrXP/view"],
+      ["AD_048_trader_Lucrativo_7792","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1sYg3pu__fyIq4oZSQ6TY-No9jSQpnmig/view"],
+      ["AD_049_trader_Lucrativo_[L05_2026-12-05_trabalho-nas-ferias_v3]","11/12/2026","Publicado ⬆️","https://drive.google.com/file/d/1ArgHi3QheFlkwD_SHofTR_up4nt643pa/view"],
+      ["AD_050_trader_Lucrativo_[AD069_trader_Lucrativo]","11/12/2026","Publicado ⬆️","https://drive.google.com/file/d/1b7NeBaG8NSIoZlNgJGPaA72sd6uONygW/view"],
+      ["AD_051_trader_Lucrativo[AD038_trader_Lucrativo]","11/12/2026","Erro ❌","https://drive.google.com/file/d/10qBf-ZszthZROEL2AtmBzb4FrLj6PSMZ/view"],
+      ["AD_052_trader_Lucrativo_[L01_2026-12-04_escritorio-com-vista_v4.]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1CMdo8RCNGvVxbL27eOM_LXQ4eYqbn_LT/view"],
+      ["AD_053_trader_Lucrativo_[AD060_DNA-DO-TRADER]","11/12/2026","Publicado ⬆️","https://drive.google.com/file/d/1cweoLunwgUGZN2zZlSLYjq3bLFNTxG-i/view"],
+      ["AD_054_trader_Lucrativo_IMG_7562.MP4","11/12/2026","Publicado ⬆️","https://drive.google.com/file/d/1qmOTYf6gMnPWSbydwOCYuwW0FvpUW1ap/view"],
+      ["AD_055_trader_Lucrativo_IMG_7640","11/12/2026","Publicado ⬆️","https://drive.google.com/file/d/1ajjdBBJ8wm0JxOFge-v6UD-eeBtMjBsU/view"],
+      ["AD_058_trader_Lucrativo_[AD18_DNA-DO-TRADER]","11/12/2026","Pronto para uso ✅","https://drive.google.com/file/d/1eMsMZ-HdpK9HQVBRtwwsWGr3eO5Mi-gL/view?usp=drive_link"]
+    ].map(([name,date,status,drive],index)=>({id:index+1,name,date,status,drive}));
+    const STORE_KEY = "trader-lucrativo-criativos-status-v1";
+    let statusOverrides = loadOverrides();
+    let items = INITIAL.map(x=>({...x,id:driveId(x.drive),status:statusOverrides[driveId(x.drive)]||x.status}));
+    let selectedId = items[0]?.id ?? null;
+    const $ = (id)=>document.getElementById(id);
+    const esc = (s)=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    function driveId(url){return url.match(/\/d\/([^/]+)/)?.[1]||url;}
+    function loadOverrides(){try{const saved=JSON.parse(localStorage.getItem(STORE_KEY)||"{}");return saved&&typeof saved==="object"&&!Array.isArray(saved)?saved:{};}catch(e){return {};}}
+    function saveItems(){try{localStorage.setItem(STORE_KEY,JSON.stringify(statusOverrides));}catch(e){}}
+    function drivePreview(url){const match=url.match(/\/d\/([^/]+)/);return match?`https://drive.google.com/file/d/${match[1]}/preview`:url.replace(/\/view(?:\?.*)?$/, "/preview");}
+    function renderStats(){const counts=Object.fromEntries(STATUSES.map(s=>[s,items.filter(x=>x.status===s).length]));$("stats").innerHTML=`<div class="stat"><b>${items.length}</b><span>Criativos na lista</span></div><div class="stat green"><b>${counts["Pronto para uso ✅"]||0}</b><span>Prontos para uso</span></div><div class="stat"><b>${counts["Publicado ⬆️"]||0}</b><span>Publicados</span></div><div class="stat red"><b>${counts["Erro ❌"]||0}</b><span>Com erro</span></div>`;}
+    function renderFilter(){const f=$("filter"),value=f.value;f.innerHTML='<option value="">Todos os status</option>'+STATUSES.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join("");f.value=value;}
+    function renderRows(){const q=$("search").value.trim().toLowerCase(),f=$("filter").value;const shown=items.filter(x=>(!q||x.name.toLowerCase().includes(q))&&(!f||x.status===f));$("visible-count").textContent=`${shown.length} ${shown.length===1?"item":"itens"}`;$("rows").innerHTML=shown.length?shown.map(x=>`<tr data-id="${x.id}" class="${x.id===selectedId?"active":""}"><td><button class="creative-link" type="button" data-select="${x.id}"><span class="play-icon">▶</span><span class="creative-name">${esc(x.name)}</span></button></td><td class="date date-col">${esc(x.date)}</td><td><select class="status-select" data-status-id="${x.id}" data-status="${esc(x.status)}" aria-label="Alterar status de ${esc(x.name)}">${STATUSES.map(s=>`<option value="${esc(s)}" ${s===x.status?"selected":""}>${esc(s)}</option>`).join("")}</select></td></tr>`).join(""):'<tr><td class="no-results" colspan="3">Nenhum criativo encontrado.</td></tr>';}
+    function renderPreview(){const x=items.find(a=>a.id===selectedId);const frame=$("reel-frame");frame.querySelector("iframe")?.remove();if(!x){$("empty-preview").style.display="flex";return;}$("empty-preview").style.display="none";const iframe=document.createElement("iframe");iframe.src=drivePreview(x.drive);iframe.title=`Prévia de ${x.name}`;iframe.allow="autoplay; encrypted-media; picture-in-picture";iframe.allowFullscreen=true;iframe.referrerPolicy="strict-origin-when-cross-origin";frame.append(iframe);$("selected-name").textContent=x.name;$("selected-date").textContent=`Entrega: ${x.date}`;$("selected-status").textContent=x.status;$("drive-link").href=x.drive;$("drive-link").classList.remove("disabled");}
+    function render(){renderStats();renderFilter();renderRows();renderPreview();}
+    async function refreshFromSheet(){try{const response=await fetch(LIVE_URL,{cache:"no-store"});if(!response.ok)throw new Error(`HTTP ${response.status}`);const raw=await response.text();const start=raw.indexOf("{");const end=raw.lastIndexOf("}");if(start<0||end<=start)throw new Error("Resposta da planilha inválida");const payload=JSON.parse(raw.slice(start,end+1));const rows=payload.table?.rows||[];const live=rows.map((row,index)=>{const c=row.c||[];const name=c[0]?.v;const date=c[1]?.f||c[1]?.v||"";const status=c[2]?.v;const drive=c[3]?.v;if(!name||!drive||!/^https:\/\/drive\.google\.com\//.test(drive))return null;return{id:driveId(drive),name:String(name),date:String(date),status:STATUSES.includes(status)?status:"Em edição ⌛️",drive:String(drive),sort:index};}).filter(Boolean);if(!live.length)throw new Error("A planilha não retornou criativos");items=live.map(x=>({...x,status:statusOverrides[x.id]||x.status}));if(!items.some(x=>x.id===selectedId))selectedId=items[0].id;render();$("sync-state").textContent=`Planilha atualizada · ${new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}`;$("sync-tag").title="Os dados são consultados novamente a cada minuto.";}catch(error){$("sync-state").textContent="Planilha indisponível · exibindo último dado";$("sync-tag").title=String(error?.message||error);}}
+    $("rows").addEventListener("click",e=>{const b=e.target.closest("[data-select]");if(!b)return;selectedId=b.dataset.select;renderRows();renderPreview();});
+    $("rows").addEventListener("change",e=>{const select=e.target.closest("[data-status-id]");if(!select)return;const item=items.find(x=>x.id===select.dataset.statusId);if(!item)return;item.status=select.value;statusOverrides[item.id]=item.status;saveItems();renderStats();renderRows();if(item.id===selectedId)renderPreview();});
+    $("search").addEventListener("input",renderRows);$("filter").addEventListener("change",renderRows);
+    $("reset").addEventListener("click",()=>{statusOverrides={};try{localStorage.removeItem(STORE_KEY);}catch(e){}items=INITIAL.map(x=>({...x,id:driveId(x.drive)}));render();refreshFromSheet();});
+    render();renderPreview();refreshFromSheet();setInterval(()=>{if(!document.hidden)refreshFromSheet();},60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshFromSheet();});
+  </script>
+</body>
+</html>
