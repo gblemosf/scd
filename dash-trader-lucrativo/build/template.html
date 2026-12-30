@@ -22,11 +22,11 @@
   <aside class="sidebar">
     <div class="logo"><div class="logo-main" id="logoMain"></div><div class="logo-sub" id="logoSub"></div></div>
     <div class="sec">Dashboards</div>
-    <div class="nav-item" data-page="kpi"><span class="ic">◎</span> Central de KPIs</div>
-    <div class="nav-item active" data-page="geral"><span class="ic">◱</span> Visão Geral</div>
-    <div class="nav-item" data-page="meta"><span class="ic">◨</span> Meta Ads</div>
-    <div class="nav-item" data-page="rel"><span class="ic">▤</span> Relatórios</div>
-    <div class="nav-item" data-page="ia"><span class="ic">✦</span> IA Insights</div>
+    <div class="nav-item" data-page="kpi" data-short="KPIs" role="button" tabindex="0"><span class="ic">◎</span> Central de KPIs</div>
+    <div class="nav-item active" data-page="geral" data-short="Geral" role="button" tabindex="0"><span class="ic">◱</span> Visão Geral</div>
+    <div class="nav-item" data-page="meta" data-short="Meta Ads" role="button" tabindex="0"><span class="ic">◨</span> Meta Ads</div>
+    <div class="nav-item" data-page="rel" data-short="Relatórios" role="button" tabindex="0"><span class="ic">▤</span> Relatórios</div>
+    <div class="nav-item" data-page="ia" data-short="IA" role="button" tabindex="0"><span class="ic">✦</span> IA Insights</div>
     <div class="foot">Somente leitura · atualiza ~30 min<br><span id="buildFoot"></span></div>
   </aside>
 
@@ -263,7 +263,7 @@
         <div id="iaCards" class="ia-cards"><div class="ia-empty">Carregando insights…</div></div>
       </div>
 
-      <div class="foot">Atualizado automaticamente a cada ~30 min via GitHub Actions + cron‑job.org. Somente leitura das planilhas. <span id="buildFoot2"></span></div>
+      <div class="foot">Atualizado automaticamente a cada ~30 min via GitHub Actions. Somente leitura das planilhas. <span id="buildFoot2"></span></div>
     </div>
   </div>
 </div>

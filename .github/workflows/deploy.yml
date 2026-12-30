@@ -35,6 +35,53 @@ jobs:
           rsync -a --exclude='.git' --exclude='.github' --exclude='dist' ./ dist/
           python dash-trader-lucrativo/build/build.py --template dash-trader-lucrativo/build/template.html --out dist/dash-trader-lucrativo/index.html
           touch dist/.nojekyll
+      - name: Validate mobile layout on push
+        if: github.event_name == 'push'
+        run: |
+          node --check dash-trader-lucrativo/build/app.js
+          python dash-trader-lucrativo/build/gerar_relatorios.py
+          mkdir -p "$RUNNER_TEMP/mobile"
+          python -m http.server 8123 --bind 127.0.0.1 --directory dist &
+          cd "$RUNNER_TEMP/mobile"
+          npm install --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          node <<'NODE'
+          const {chromium}=require('playwright-core');
+          (async()=>{
+           const browser=await chromium.launch({channel:'chrome'});
+           try{
+           const page=await browser.newPage({hasTouch:true});
+           const errors=[];
+           page.on('pageerror',e=>errors.push(e.name));
+           await page.goto('http://127.0.0.1:8123/dash-trader-lucrativo/');
+           for(const width of [320,390,624,1280]){
+            await page.setViewportSize({width,height:844});
+            for(let theme=0;theme<2;theme++){
+             for(const key of ['geral','meta','rel','ia','kpi']){
+              await page.locator('[data-page="'+key+'"]').tap({timeout:5000});
+              await page.locator('#page-'+key+'.active').waitFor({timeout:5000});
+              if(key==='geral'){
+               await page.locator('#periodBtn').tap();
+               await page.locator('#ppCancel').tap();
+              }
+              const extra=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
+              console.log(width,theme,key,'overflow',extra);
+              if(extra>1)console.log(await page.evaluate(()=>Array.from(document.querySelectorAll('.page.active *, .topbar *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1&&!e.closest('.tbl-wrap,.kc-tbl')).slice(0,6).map(e=>e.className||e.tagName)));
+              if(width===390)await page.screenshot({path:'shots/'+key+theme+'.png'});
+             }
+             await page.locator('#themeBtn').tap();
+            }
+           }
+           if(errors.length)throw Error(errors.join(','));
+           }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          NODE
+      - name: Mobile screenshots
+        if: github.event_name == 'push' && always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobile-preview
+          path: ${{ runner.temp }}/mobile/shots
+          retention-days: 3
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
