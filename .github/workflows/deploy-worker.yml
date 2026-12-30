@@ -1,0 +1,53 @@
+name: Deploy IA Worker (Cloudflare)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Provision KV namespace
+        working-directory: dash-trader-lucrativo/ia-worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CI: "true"
+        run: |
+          set -uo pipefail
+          npm install -g wrangler >/dev/null 2>&1
+          WORKER_NAME=$(awk -F'"' '$1 ~ /^name[[:space:]]*=/ { print $2; exit }' wrangler.toml)
+          TITLE="${WORKER_NAME}-INSIGHTS_KV"
+          find_id() {
+            wrangler kv namespace list 2>/dev/null | node -e "let d='';process.stdin.on('data',c=>d+=c);process.stdin.on('end',()=>{try{const a=JSON.parse(d);const m=a.find(n=>n.title==='$TITLE');if(m)process.stdout.write(m.id)}catch(e){}});"
+          }
+          ID=$(find_id)
+          if [ -z "$ID" ]; then wrangler kv namespace create "$TITLE" || true; ID=$(find_id); fi
+          if [ -n "$ID" ]; then
+            sed -i "s/__KV_NAMESPACE_ID__/$ID/" wrangler.toml
+          else
+            echo "::warning::KV indisponível; publique sem persistência após conferir Workers KV Storage: Edit."
+            sed -i '/^\[\[kv_namespaces\]\]$/,/^id = "__KV_NAMESPACE_ID__"$/d' wrangler.toml
+          fi
+      - name: Deploy Worker and set secrets
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: dash-trader-lucrativo/ia-worker
+          command: deploy
+          secrets: |
+            ANTHROPIC_API_KEY
+            INSIGHTS_PASSWORD
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          INSIGHTS_PASSWORD: ${{ secrets.INSIGHTS_PASSWORD }}
