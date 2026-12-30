@@ -33,7 +33,7 @@ jobs:
         run: |
           mkdir -p dist
           rsync -a --exclude='.git' --exclude='.github' --exclude='dist' ./ dist/
-          python dash-trader-lucrativo/build/build.py --out dist/dash-trader-lucrativo/index.html
+          python dash-trader-lucrativo/build/build.py --template dash-trader-lucrativo/build/template.html --out dist/dash-trader-lucrativo/index.html
           touch dist/.nojekyll
       - name: Configure Pages
         uses: actions/configure-pages@v5
