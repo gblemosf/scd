@@ -512,3 +512,11 @@
  .topbar .toggle-label{font-size:11px}
  .topbar .btn{font-size:11px;padding:6px}
 }
+
+.ia-cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.ia-empty,.ins-card,.ia-fields label,.ia-fields input,.grid>*,.funnel-charts>*,.rel-ads-grid>*,.rel-ov>*,.rel-cards>*{min-width:0}
+.ia-fields label{width:min(100%,320px)}
+.ia-empty,.ins-card,.rel-card .rv{white-space:normal;overflow-wrap:anywhere}
+@media(min-width:901px) and (max-width:1460px){
+ .rel-ov,.rel-ads-grid{grid-template-columns:minmax(0,1fr)}
+}
