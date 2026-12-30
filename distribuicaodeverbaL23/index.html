@@ -13,21 +13,30 @@
 .section-title{font-size:15px;margin:30px 0 13px}.table-wrap{overflow:hidden;border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;color:var(--muted);font-size:11px;letter-spacing:.09em;text-transform:uppercase;background:#0d1424;padding:13px 15px}td{padding:12px 15px;border-top:1px solid #253047}tr:last-child td{font-weight:800;background:#0d1424;border-top:1px solid #3b4964}.money{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.share{color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}.stage{font-weight:650}.bar{height:5px;background:#253047;border-radius:99px;margin-top:7px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--accent));border-radius:99px}.note{margin:19px 0 0;color:var(--muted);font-size:12px;line-height:1.6}.foot{margin-top:23px;padding-top:17px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}
 @media(max-width:640px){body{padding:18px 10px}.card{padding:23px 16px;border-radius:17px}.summary{grid-template-columns:1fr 1fr}.stat.primary{grid-column:1/-1}.stat strong{font-size:18px}.stat.primary strong{font-size:26px}th,td{padding:11px 9px;font-size:12px}.share{display:none}.foot{display:block}.foot span{display:block;margin-top:5px}}
 @media print{body{background:#fff;color:#101827;padding:0}.card{box-shadow:none;background:#fff;border-color:#d6dce6}.stat,th,tr:last-child td{background:#f4f6fa}.stat span,.sub,.note,.foot,th,.share{color:#596579}.stat.primary strong{color:#926610}.table-wrap,.stat{border-color:#d6dce6}td{border-color:#e1e5eb}.bar{background:#e3e7ee}}
+section{display:grid;grid-template-columns:1fr 1fr;gap:14px}aside{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:14px;padding:18px;break-inside:avoid}aside+aside{border-top-color:var(--accent)}h2{font-size:19px;margin:0 0 12px}aside p,.note{font-size:14px;line-height:1.5;color:var(--muted);margin:10px 0 0}b{color:var(--text)}tbody tr:nth-last-child(2),tbody tr:nth-last-child(3){background:#e7b65b10}.note{padding:14px;border-left:3px solid var(--accent)}@media(max-width:640px){section{grid-template-columns:1fr}.share{display:table-cell}.card{padding:18px 10px}th,td{padding:10px 4px;font-size:11px;letter-spacing:0}.stage{min-width:86px}}@media print{b,aside p{color:#182335}table{break-inside:avoid}td{padding:7px}}
 </style>
 </head>
 <body>
 <main class="wrap"><article class="card">
 <div class="eyebrow">Plano de mídia · L23</div>
 <h1 class="title">Distribuição de verba<br>Countdown L23</h1>
-<p class="sub">Aquecimento progressivo até o dia da campanha, com um par de criativos estáticos para feed e stories em cada etapa.</p>
+<p class="sub">De 31/12/2026 a 11/01/2027, os leads recebem o lembrete do dia enquanto os vídeos de aquecimento rodam em paralelo.</p>
 <div class="summary">
   <div class="stat primary"><span>Verba total do countdown</span><strong>R$ 10.000</strong></div>
   <div class="stat"><span>Período</span><strong>31/12 a 11/01</strong></div>
   <div class="stat"><span>Etapas</span><strong>12 dias</strong></div>
 </div>
-<h2 class="section-title">Distribuição por etapa</h2>
+<section>
+<aside><h2>01 · Countdown</h2><b>ABO · 1 campanha / 12 conjuntos</b>
+<p>Programar um conjunto por data, de “Faltam 11 dias” até “É hoje”. Usar o orçamento total da linha correspondente e encerrar a entrega no próprio dia.</p>
+<p>Em cada conjunto, subir o estático nas versões Feed e Stories e, quando disponível, o vídeo da mesma etapa. A Meta distribui a verba entre os anúncios.</p></aside>
+<aside><h2>02 · Aquecimento</h2><b>CBO · 1 campanha / 1 conjunto</b>
+<p>Reunir todos os vídeos de aquecimento em um único conjunto para os leads. Manter a campanha durante os 12 dias, sem trocar o conjunto a cada lembrete.</p>
+<p>Acompanhar gasto, frequência e custo por clique por anúncio. Se a frequência subir e o clique encarecer, revisar os vídeos e pausar os que perderem desempenho.</p>
+<p><b>Verba a definir à parte dos R$ 10.000.</b></p></aside></section>
+<h2 class="section-title">Verba por conjunto do Countdown</h2>
 <div class="table-wrap"><table>
-<thead><tr><th>Data</th><th>Etapa</th><th class="money">Verba</th><th class="share">Participação</th></tr></thead>
+<thead><tr><th>Data</th><th>Conjunto</th><th class="money">Verba</th><th class="share">% do total</th></tr></thead>
 <tbody>
 <tr><td>31/12</td><td class="stage">Faltam 11 dias<div class="bar"><i style="width:10%"></i></div></td><td class="money">R$ 200</td><td class="share">2%</td></tr>
 <tr><td>01/01</td><td class="stage">Faltam 10 dias<div class="bar"><i style="width:15%"></i></div></td><td class="money">R$ 300</td><td class="share">3%</td></tr>
@@ -39,11 +48,13 @@
 <tr><td>07/01</td><td class="stage">Faltam 4 dias<div class="bar"><i style="width:45%"></i></div></td><td class="money">R$ 900</td><td class="share">9%</td></tr>
 <tr><td>08/01</td><td class="stage">Faltam 3 dias<div class="bar"><i style="width:50%"></i></div></td><td class="money">R$ 1.000</td><td class="share">10%</td></tr>
 <tr><td>09/01</td><td class="stage">Faltam 2 dias<div class="bar"><i style="width:55%"></i></div></td><td class="money">R$ 1.100</td><td class="share">11%</td></tr>
-<tr><td>10/01</td><td class="stage">Falta 1 dia<div class="bar"><i style="width:75%"></i></div></td><td class="money">R$ 1.500</td><td class="share">15%</td></tr>
-<tr><td>11/01</td><td class="stage">É Hoje<div class="bar"><i style="width:100%"></i></div></td><td class="money">R$ 2.000</td><td class="share">20%</td></tr>
+<tr><td>10/01</td><td class="stage">É amanhã<div class="bar"><i style="width:75%"></i></div></td><td class="money">R$ 1.500</td><td class="share">15%</td></tr>
+<tr><td>11/01</td><td class="stage">É hoje<div class="bar"><i style="width:100%"></i></div></td><td class="money">R$ 2.000</td><td class="share">20%</td></tr>
 <tr><td colspan="2">TOTAL DO COUNTDOWN</td><td class="money">R$ 10.000</td><td class="share">100%</td></tr>
 </tbody></table></div>
-<p class="note">A verba cresce gradualmente ao longo da contagem. Os dois últimos dias concentram R$ 3.500 (35% do total). Valores apresentados por etapa; cada etapa contempla o par de criativos feed/story.</p>
+<p class="note"><b>R$ 3.500 nos dois últimos dias</b> · “É amanhã” e “É hoje” concentram 35% da verba da contagem regressiva.</p>
+<h2 class="section-title">Quando o Pompeu pedir prioridade para um criativo</h2>
+<p class="sub">Só nesse caso, usar uma campanha ABO paralela com um anúncio por conjunto. Reservar verba específica para cada peça e definir o período de veiculação. Se for um lembrete, descontar a reserva do conjunto do mesmo dia para manter o teto de R$ 10.000.</p>
 <div class="foot"><span>Countdown L23</span><span>Distribuição planejada · 31/12–11/01</span></div>
 </article></main>
 </body>
